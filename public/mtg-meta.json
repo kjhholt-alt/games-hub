@@ -1,12 +1,12 @@
 {
   "schema": "buildkit-mtg-meta@1",
   "status": "published",
-  "computed_at": "2026-12-14T14:45:02Z",
+  "computed_at": "2026-12-15T14:45:03Z",
   "boilerplate": "BuildKit MTG Meta Hub is unofficial Fan Content permitted under the Wizards of the Coast Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. (c) Wizards of the Coast LLC.",
   "modules": {
     "banlist": {
       "status": "published",
-      "computed_at": "2026-12-14T14:45:02Z",
+      "computed_at": "2026-12-15T14:45:03Z",
       "methodology": "Snapshot of Scryfall's machine-readable legalities (the ban truth) as of this bulk-data pull. Scryfall's legality statuses are legal/not_legal/restricted/banned \u2014 there is no separate 'suspended' status, so Vintage-style restricted cards are reported alongside banned rather than inventing a status Scryfall doesn't expose. See the linked Wizards announcement page for the human explanation and change history; Scryfall doesn't carry ban dates, so this row does not claim a 'last B&R change' date it can't ground.",
       "attribution": [
         "Card legalities + sets via Scryfall (scryfall.com)"
@@ -17,7 +17,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 13,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "standard",
           "format_name": "Standard",
@@ -44,7 +44,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 14,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "competitivebrawl",
           "format_name": "Competitive Brawl",
@@ -73,7 +73,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 0,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "standardbrawl",
           "format_name": "Brawl",
@@ -85,8 +85,8 @@
           "sources": [
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
-          "sample_size": 83,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "sample_size": 81,
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "commander",
           "format_name": "Commander",
@@ -118,7 +118,6 @@
             "Fastbond",
             "Flash",
             "Golos, Tireless Pilgrim",
-            "Griselbrand",
             "Hired Heist",
             "Hold the Perimeter",
             "Hullbreacher",
@@ -161,7 +160,6 @@
             "Stone-Throwing Devils",
             "Summoner's Bond",
             "Sundering Titan",
-            "Sylvan Primordial",
             "Tempest Efreet",
             "Time Vault",
             "Time Walk",
@@ -183,7 +181,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 34,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "pioneer",
           "format_name": "Pioneer",
@@ -231,7 +229,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 54,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "modern",
           "format_name": "Modern",
@@ -299,7 +297,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 84,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "historic",
           "format_name": "Historic",
@@ -397,7 +395,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 5,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "timeless",
           "format_name": "Timeless",
@@ -415,7 +413,7 @@
     },
     "calendar": {
       "status": "published",
-      "computed_at": "2026-12-14T14:45:02Z",
+      "computed_at": "2026-12-15T14:45:03Z",
       "methodology": "Recent real (non-digital) expansion/core/commander/masters sets from Scryfall's /sets endpoint, newest first \u2014 near-zero maintenance per METAHUB-SPEC.md module 4. 'standard_legal' is read directly off whether Scryfall reports ANY card from that set as Standard-legal (ground truth, not a hand-maintained rotation calendar).",
       "attribution": [
         "Card legalities + sets via Scryfall (scryfall.com)"
@@ -426,3139 +424,183 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 12,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "set_code": "MDD",
           "set_name": "Marvel: Darkhold Destiny",
           "set_type": "expansion",
           "released_at": "2027-04-09",
           "standard_legal": true,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/mdd.svg?1796619600"
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/mdd.svg?1797224400"
         },
         {
           "sources": [
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "set_code": "MDC",
           "set_name": "Darkhold Destiny Commander",
           "set_type": "commander",
           "released_at": "2027-04-09",
           "standard_legal": false,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/mdc.svg?1796619600"
-        },
-        {
-          "sources": [
-            "Card legalities + sets via Scryfall (scryfall.com)"
-          ],
-          "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "set_code": "NAC",
-          "set_name": "Nauctis: The Sunken Realm Commander",
-          "set_type": "commander",
-          "released_at": "2027-02-05",
-          "standard_legal": false,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/nac.svg?1796619600"
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/mdc.svg?1797224400"
         },
         {
           "sources": [
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 24,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "set_code": "NAU",
           "set_name": "Nauctis: The Sunken Realm",
           "set_type": "expansion",
           "released_at": "2027-02-05",
           "standard_legal": false,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/nau.svg?1796619600"
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/nau.svg?1797224400"
         },
         {
           "sources": [
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
-          "sample_size": 556,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "sample_size": 4,
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
-          "set_code": "TRC",
-          "set_name": "Star Trek Commander",
+          "set_code": "NAC",
+          "set_name": "Nauctis: The Sunken Realm Commander",
           "set_type": "commander",
-          "released_at": "2026-11-13",
-          "standard_legal": true,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/trc.svg?1796619600"
+          "released_at": "2027-02-05",
+          "standard_legal": false,
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/nac.svg?1797224400"
         },
         {
           "sources": [
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 587,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "set_code": "TRK",
           "set_name": "Star Trek",
           "set_type": "expansion",
           "released_at": "2026-11-13",
           "standard_legal": true,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/trk.svg?1796619600"
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/trk.svg?1797224400"
+        },
+        {
+          "sources": [
+            "Card legalities + sets via Scryfall (scryfall.com)"
+          ],
+          "sample_size": 556,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "set_code": "TRC",
+          "set_name": "Star Trek Commander",
+          "set_type": "commander",
+          "released_at": "2026-11-13",
+          "standard_legal": true,
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/trc.svg?1797224400"
         },
         {
           "sources": [
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 80,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "set_code": "MBC",
           "set_name": "Mystery Booster Commander Edition",
           "set_type": "draft_innovation",
           "released_at": "2026-10-19",
           "standard_legal": false,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/mbc.svg?1796619600"
-        },
-        {
-          "sources": [
-            "Card legalities + sets via Scryfall (scryfall.com)"
-          ],
-          "sample_size": 103,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "set_code": "FRC",
-          "set_name": "Reality Fracture Commander",
-          "set_type": "commander",
-          "released_at": "2026-10-02",
-          "standard_legal": true,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/frc.svg?1796619600"
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/mbc.svg?1797224400"
         },
         {
           "sources": [
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 462,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "set_code": "FRA",
           "set_name": "Reality Fracture",
           "set_type": "expansion",
           "released_at": "2026-10-02",
           "standard_legal": true,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/fra.svg?1796619600"
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/fra.svg?1797224400"
+        },
+        {
+          "sources": [
+            "Card legalities + sets via Scryfall (scryfall.com)"
+          ],
+          "sample_size": 103,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "set_code": "FRC",
+          "set_name": "Reality Fracture Commander",
+          "set_type": "commander",
+          "released_at": "2026-10-02",
+          "standard_legal": true,
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/frc.svg?1797224400"
         },
         {
           "sources": [
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 321,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "set_code": "HOB",
           "set_name": "The Hobbit",
           "set_type": "expansion",
           "released_at": "2026-08-14",
           "standard_legal": true,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/hob.svg?1796619600"
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/hob.svg?1797224400"
         },
         {
           "sources": [
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 866,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "set_code": "MSC",
           "set_name": "Marvel Super Heroes Commander",
           "set_type": "commander",
           "released_at": "2026-06-26",
           "standard_legal": true,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/msc.svg?1796619600"
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/msc.svg?1797224400"
         },
         {
           "sources": [
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 453,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "set_code": "MSH",
           "set_name": "Marvel Super Heroes",
           "set_type": "expansion",
           "released_at": "2026-06-26",
           "standard_legal": true,
-          "icon_svg_uri": "https://svgs.scryfall.io/sets/msh.svg?1796619600"
+          "icon_svg_uri": "https://svgs.scryfall.io/sets/msh.svg?1797224400"
         }
       ]
     },
     "edh_tournaments": {
-      "status": "published",
-      "computed_at": "2026-12-14T14:45:02Z",
-      "methodology": "Real Commander/cEDH tournament results from topdeck.gg's public tournament-results API (last 30 days, format=EDH) -- see the per-event event_url for the source. Up to 40 of the most recent events are shown; top_standings = up to 8 players per event, ranked by OUR OWN win differential (wins - losses, ties broken by wins) -- topdeck.gg's real API carries no organizer-tagged 'placement'/'standing' field, so this is not the event's official final standings. commanders = the standing's real commander name(s) ONLY when topdeck.gg's structured decklist import (deckObj.Commanders, verified live 2026-07-11 as genuinely real for roughly 43% of standings -- most commonly a Moxfield import) is present for that standing; otherwise null, never inferred from an unparsed decklist. sample_size = player_count (a real recorded event, not a statistical estimate, hence always-high confidence like the banlist/calendar modules).",
+      "status": "pending_key",
+      "computed_at": "2026-12-15T14:45:03Z",
+      "methodology": "Real Commander/cEDH tournament results from topdeck.gg's public tournament-results API (last 30 days, format=EDH) -- see the per-event event_url for the source. Up to 40 of the most recent events are shown; top_standings = up to 8 players per event, ranked by OUR OWN win differential (wins - losses, ties broken by wins) -- topdeck.gg's real API carries no organizer-tagged 'placement'/'standing' field, so this is not the event's official final standings. commanders = the standing's real commander name(s) ONLY when topdeck.gg's structured decklist import (deckObj.Commanders, verified live 2026-07-11 as genuinely real for roughly 43% of standings -- most commonly a Moxfield import) is present for that standing; otherwise null, never inferred from an unparsed decklist. sample_size = player_count (a real recorded event, not a statistical estimate, hence always-high confidence like the banlist/calendar modules). Status: pending_key -- this module ships zero rows until TOPDECK_API_KEY is configured (a free 2-minute signup at https://topdeck.gg); it never invents a tournament while the key is absent.",
       "attribution": [
         "Tournament results via topdeck.gg"
       ],
-      "rows": [
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 32,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Test Event for Dan and Noam",
-          "tid": "test-event-for-dan-and-noam",
-          "date": "2030-10-26T16:00:00Z",
-          "player_count": 32,
-          "event_url": "https://topdeck.gg/event/test-event-for-dan-and-noam",
-          "top_standings": [
-            {
-              "player": "Player 07",
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Player 11",
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Player 12",
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Player 13",
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Dan Aronowitz [NJcEDH]",
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "commanders": [
-                "Kinnan, Bonder Prodigy"
-              ]
-            },
-            {
-              "player": "Noam Opitz [NjcEDH]",
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Player 15",
-              "wins": 0,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Player 16",
-              "wins": 0,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 15,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Temp event",
-          "tid": "temp-event",
-          "date": "2027-12-31T04:00:00Z",
-          "player_count": 15,
-          "event_url": "https://topdeck.gg/event/temp-event",
-          "top_standings": [
-            {
-              "player": "Larry",
-              "wins": 2,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Gerald",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Ian",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Andrew",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Eeto",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Gabriel",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Kancheong",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Vincent",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 20,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Test Tourney",
-          "tid": "test-tourney-411",
-          "date": "2027-12-27T19:00:00Z",
-          "player_count": 20,
-          "event_url": "https://topdeck.gg/event/test-tourney-411",
-          "top_standings": [
-            {
-              "player": "Bot 10",
-              "wins": 1,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "17",
-              "wins": 1,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Bot 2",
-              "wins": 1,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "12",
-              "wins": 1,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "20",
-              "wins": 1,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Bot 3",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "16",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "19",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 7,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "PRUEBAS 4",
-          "tid": "pruebas-4",
-          "date": "2026-12-31T20:03:00Z",
-          "player_count": 7,
-          "event_url": "https://topdeck.gg/event/pruebas-4",
-          "top_standings": [
-            {
-              "player": "Alberto Gonz\u00e1lez ",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "A",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "D",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "B",
-              "wins": 1,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "D",
-              "wins": 1,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "S",
-              "wins": 0,
-              "losses": 4,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "C",
-              "wins": 0,
-              "losses": 4,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 8,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Guilded Goose",
-          "tid": "guilded-goose",
-          "date": "2026-12-20T21:00:00Z",
-          "player_count": 8,
-          "event_url": "https://topdeck.gg/event/guilded-goose",
-          "top_standings": [
-            {
-              "player": "Alex G",
-              "wins": 3,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Manuel Escobar",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Lydia W",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Mario G",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Manny E",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Steven A",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Zeus E",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Manuel E",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 17,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "King Of The North (East) Invitational 2026 - Darlington - North East cEDH",
-          "tid": "king-of-the-north-east-invitational-2026",
-          "date": "2026-12-13T09:45:00Z",
-          "player_count": 17,
-          "event_url": "https://topdeck.gg/event/king-of-the-north-east-invitational-2026",
-          "top_standings": [
-            {
-              "player": "Sam Thompson",
-              "wins": 2,
-              "losses": 0,
-              "draws": 0,
-              "commanders": [
-                "Kraum, Ludevic's Opus",
-                "Tymna the Weaver"
-              ]
-            },
-            {
-              "player": "Ben Corry",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Kraum, Ludevic's Opus",
-                "Tymna the Weaver"
-              ]
-            },
-            {
-              "player": "Andrew Chapman",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Kraum, Ludevic's Opus",
-                "Tymna the Weaver"
-              ]
-            },
-            {
-              "player": "Ben",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Kinnan, Bonder Prodigy"
-              ]
-            },
-            {
-              "player": "James Ruler",
-              "wins": 0,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Ashley Bennett | North East cEDH",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Rograkh, Son of Rohgahh",
-                "Thrasios, Triton Hero"
-              ]
-            },
-            {
-              "player": "William Tierney | North East cEDH",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Rograkh, Son of Rohgahh",
-                "Tymna the Weaver"
-              ]
-            },
-            {
-              "player": "Anna Robson",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "The Gitrog Monster"
-              ]
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 12,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Magic 13-12-26",
-          "tid": "magic-13-12-26",
-          "date": "2026-12-13T09:00:00Z",
-          "player_count": 12,
-          "event_url": "https://topdeck.gg/event/magic-13-12-26",
-          "top_standings": [
-            {
-              "player": "Juan Carlos",
-              "wins": 3,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Trigger",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Miguel \u00c1ngel",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Maria",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Peter",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Daniel Cuevas",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Iv\u00e1n",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Daniel Jes\u00fas",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 36,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "b3 t7 tournament",
-          "tid": "b3-t7-tournament-3",
-          "date": "2026-12-13T07:00:00Z",
-          "player_count": 36,
-          "event_url": "https://topdeck.gg/event/b3-t7-tournament-3",
-          "top_standings": [
-            {
-              "player": "Yoh Molano",
-              "wins": 3,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "AKB Thana",
-              "wins": 3,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Mark Ryan Alzola",
-              "wins": 2,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "RafHerrera",
-              "wins": 2,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Kelvin",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Ponch Oreo",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "CAS",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Louie Ang",
-              "wins": 1,
-              "losses": 2,
-              "draws": 1,
-              "commanders": [
-                "Kefka, Court Mage // Kefka, Ruler of Ruin"
-              ]
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "TRK: Commander B3",
-          "tid": "trk-commander-b3-3",
-          "date": "2026-12-13T07:00:00Z",
-          "player_count": 4,
-          "event_url": "https://topdeck.gg/event/trk-commander-b3-3",
-          "top_standings": [
-            {
-              "player": "Goitia\tJorge",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Howard\tPau",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Aldea\tElmer john",
-              "wins": 0,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "JG\tJepoy",
-              "wins": 0,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 34,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "12\u670813cedh\u5e74\u8d5b",
-          "tid": "1213cedh",
-          "date": "2026-12-13T06:30:00Z",
-          "player_count": 34,
-          "event_url": "https://topdeck.gg/event/1213cedh",
-          "top_standings": [
-            {
-              "player": "\u672f\u5bb6",
-              "wins": 2,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "\u6b7b\u7237",
-              "wins": 2,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "\u9ec4\u987a\u8f89",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "zly",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "waz",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "joker",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "\u4e0d\u79d1\u5b66",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "med",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 8,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "PCL Commander Deck Building League - Final Round: $100 Budget",
-          "tid": "round-5",
-          "date": "2026-12-13T02:30:00Z",
-          "player_count": 8,
-          "event_url": "https://topdeck.gg/event/round-5",
-          "top_standings": [
-            {
-              "player": "Jonathan Lim",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Y'shtola, Night's Blessed"
-              ]
-            },
-            {
-              "player": "Damon Mitchell",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Kinnan, Bonder Prodigy"
-              ]
-            },
-            {
-              "player": "David Hurst",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Kediss, Emberclaw Familiar",
-                "Malcolm, Keen-Eyed Navigator"
-              ]
-            },
-            {
-              "player": "Harris Xu",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": [
-                "Koth of the Homestead"
-              ]
-            },
-            {
-              "player": "Cora Betts",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": [
-                "Trostani, Selesnya's Voice"
-              ]
-            },
-            {
-              "player": "Logan Papenfuss",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": [
-                "Zinnia, Valley's Voice"
-              ]
-            },
-            {
-              "player": "Brendan Sheehan",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": [
-                "Odric, Lunarch Marshal"
-              ]
-            },
-            {
-              "player": "Colin Kavanagh",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": [
-                "Anje Falkenrath"
-              ]
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 12,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "CEDH At The Lair",
-          "tid": "cedh-at-the-lair-2026-12-13",
-          "date": "2026-12-13T02:00:00Z",
-          "player_count": 12,
-          "event_url": "https://topdeck.gg/event/cedh-at-the-lair-2026-12-13",
-          "top_standings": [
-            {
-              "player": "Brad",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Donald",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jason Res",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jeremy",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Brandon",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Laura",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Randall",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Sean",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 12,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Season 10 Tour 3 Week 4",
-          "tid": "season-10-tour-3-week-4",
-          "date": "2026-12-13T02:00:00Z",
-          "player_count": 12,
-          "event_url": "https://topdeck.gg/event/season-10-tour-3-week-4",
-          "top_standings": [
-            {
-              "player": "Clinton Bounds",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Mark W",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Les Cannady",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Erica",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Dakota Colpitts ",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Evan",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jack Kulju",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Thomas Dellerba",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 7,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Bracket 2 Store Championship Qualifier",
-          "tid": "bracket-2-store-championship-qualifier",
-          "date": "2026-12-13T01:00:00Z",
-          "player_count": 7,
-          "event_url": "https://topdeck.gg/event/bracket-2-store-championship-qualifier",
-          "top_standings": [
-            {
-              "player": "DeZ",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Roman Delatorre",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jorville Mariano",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": [
-                "Slicer, Hired Muscle // Slicer, High-Speed Antagonist"
-              ]
-            },
-            {
-              "player": "Everardo Franco",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Bailey LaMotte",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jose Rodriguez",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Kyle Velasco ",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 24,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Bracket 3",
-          "tid": "bracket-3-2026-12-12",
-          "date": "2026-12-13T01:00:00Z",
-          "player_count": 24,
-          "event_url": "https://topdeck.gg/event/bracket-3-2026-12-12",
-          "top_standings": [
-            {
-              "player": "Christian Brunner",
-              "wins": 3,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Rafael Mendez ",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Dathan",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jake Coronado",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Xander",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Christian Reyes",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Hunter",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Nick Raines",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 7,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "commander sunday 13/12/26",
-          "tid": "commander-sunday-131226",
-          "date": "2026-12-13T01:00:00Z",
-          "player_count": 7,
-          "event_url": "https://topdeck.gg/event/commander-sunday-131226",
-          "top_standings": [
-            {
-              "player": "JR",
-              "wins": 2,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Jordan",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Sean",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Maggaggie",
-              "wins": 0,
-              "losses": 2,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Pedro",
-              "wins": 0,
-              "losses": 2,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Blake",
-              "wins": 0,
-              "losses": 2,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Aidan",
-              "wins": 0,
-              "losses": 2,
-              "draws": 1,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 8,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Saturday Night Commander 3",
-          "tid": "saturday-night-commander-3-701",
-          "date": "2026-12-13T01:00:00Z",
-          "player_count": 8,
-          "event_url": "https://topdeck.gg/event/saturday-night-commander-3-701",
-          "top_standings": [
-            {
-              "player": "Ben Foster",
-              "wins": 3,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Donald Embrey",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "John Fairbanks",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Rowan Lee",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Thiemo Tornau",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Josh Snyder",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jessi Davis",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Richard Hudson",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 24,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Chromatic Dragon Games CEDH",
-          "tid": "chromatic-dragon-games-cedh-240",
-          "date": "2026-12-13T00:00:00Z",
-          "player_count": 24,
-          "event_url": "https://topdeck.gg/event/chromatic-dragon-games-cedh-240",
-          "top_standings": [
-            {
-              "player": "Andrew Hawkins",
-              "wins": 4,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Ryan Murphy",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Finn McGrail",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "John Andrews",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Captsharpieguy",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Big_Bear_Energy",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Ayden Lavigne",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Alden McClure ",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": [
-                "Thrasios, Triton Hero",
-                "Vial Smasher the Fierce"
-              ]
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 8,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Commander Tournament (bracket 2)",
-          "tid": "commander-tournament-bracket-2-2",
-          "date": "2026-12-13T00:00:00Z",
-          "player_count": 8,
-          "event_url": "https://topdeck.gg/event/commander-tournament-bracket-2-2",
-          "top_standings": [
-            {
-              "player": "William Southerland",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Reese Seaver",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Angelia Thompson",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Anthony ",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jason Thompson",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Abran",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Colton Hull",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Amy Smith",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 12,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Saturday Night Commander",
-          "tid": "saturday-night-commander-834",
-          "date": "2026-12-13T00:00:00Z",
-          "player_count": 12,
-          "event_url": "https://topdeck.gg/event/saturday-night-commander-834",
-          "top_standings": [
-            {
-              "player": "Munki",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Colin",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Paul",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Nick",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Brett",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Tony",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Nicolas",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Paris",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 20,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "White Elephant Commander",
-          "tid": "white-elephant-commander",
-          "date": "2026-12-13T00:00:00Z",
-          "player_count": 20,
-          "event_url": "https://topdeck.gg/event/white-elephant-commander",
-          "top_standings": [
-            {
-              "player": "Jake Weese",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Andrew Avery",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Todd Scott",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Yvette Bernard",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Jennifer Watt",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jacob Miller",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Heber S",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Nichole Ruiz",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 17,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Commander Tournament",
-          "tid": "commander-tournament-2026-12-12",
-          "date": "2026-12-12T23:00:00Z",
-          "player_count": 17,
-          "event_url": "https://topdeck.gg/event/commander-tournament-2026-12-12",
-          "top_standings": [
-            {
-              "player": "Camarama",
-              "wins": 3,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jayme",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Cullen",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Harley",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Caleb",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Michael harris",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "John",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Zak",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 20,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "EDH Bracket 2 en Madtoyz #2",
-          "tid": "edh-bracket-2-en-madtoyz-2",
-          "date": "2026-12-12T23:00:00Z",
-          "player_count": 20,
-          "event_url": "https://topdeck.gg/event/edh-bracket-2-en-madtoyz-2",
-          "top_standings": [
-            {
-              "player": "Unamunof",
-              "wins": 2,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "ferpietragallo@hotmail.com",
-              "wins": 2,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Ezequiel",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Gabriel",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "The Scarlet Witch"
-              ]
-            },
-            {
-              "player": "Fernando Reyes",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Cloud, Midgar Mercenary"
-              ]
-            },
-            {
-              "player": "Joaquin Roldan",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": [
-                "Caesar, Legion's Emperor"
-              ]
-            },
-            {
-              "player": "Lucho",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": [
-                "The Serpent Society"
-              ]
-            },
-            {
-              "player": "Miguel Mej\u00eda",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": [
-                "Teferi, Temporal Archmage"
-              ]
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 25,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Killerfinds Commander Night",
-          "tid": "killerfinds-commander-night-374",
-          "date": "2026-12-12T23:00:00Z",
-          "player_count": 25,
-          "event_url": "https://topdeck.gg/event/killerfinds-commander-night-374",
-          "top_standings": [
-            {
-              "player": "John Rock",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jeremy Barber",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Caleb",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Deyante terry",
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Nathan Yandow",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Brennon Bourque",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Caleb Fields",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Nick horvath",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 10,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "try to win cedh",
-          "tid": "try-to-win-cedh",
-          "date": "2026-12-12T23:00:00Z",
-          "player_count": 10,
-          "event_url": "https://topdeck.gg/event/try-to-win-cedh",
-          "top_standings": [
-            {
-              "player": "Brandon Schermock",
-              "wins": 2,
-              "losses": 0,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Justin Mcnutt",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "mike cooper",
-              "wins": 1,
-              "losses": 2,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Darren Scarano",
-              "wins": 1,
-              "losses": 2,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Kayson",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jonathan Mitchum",
-              "wins": 0,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Big Dirty",
-              "wins": 0,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": " Isaiah Taylor",
-              "wins": 0,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "E&T Collectible\u2019s cEDH Slobberknocker",
-          "tid": "cedh-138",
-          "date": "2026-12-12T22:30:00Z",
-          "player_count": 4,
-          "event_url": "https://topdeck.gg/event/cedh-138",
-          "top_standings": [
-            {
-              "player": "Alex Markov",
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "commanders": [
-                "Derevi, Empyrial Tactician"
-              ]
-            },
-            {
-              "player": "Alexandria Pontius ",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Kinnan, Bonder Prodigy"
-              ]
-            },
-            {
-              "player": "Zach Smith",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Yuriko, the Tiger's Shadow"
-              ]
-            },
-            {
-              "player": "Jarred V.S. Dhonau",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 24,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Dueler's Guild Monthly - December",
-          "tid": "duelers-guild-monthly-december",
-          "date": "2026-12-12T22:00:00Z",
-          "player_count": 24,
-          "event_url": "https://topdeck.gg/event/duelers-guild-monthly-december",
-          "top_standings": [
-            {
-              "player": "Rupan",
-              "wins": 3,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Gyruda, Doom of Depths"
-              ]
-            },
-            {
-              "player": "Brian Muldowney",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": [
-                "Oswald Fiddlebender"
-              ]
-            },
-            {
-              "player": "Vinnie Taitingfong",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": [
-                "Tivit, Seller of Secrets"
-              ]
-            },
-            {
-              "player": "Ezra",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Colt Avery",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": [
-                "Kefka, Court Mage"
-              ]
-            },
-            {
-              "player": "Kobeyaschi",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": [
-                "Rograkh, Son of Rohgahh",
-                "Silas Renn, Seeker Adept"
-              ]
-            },
-            {
-              "player": "Calvin  Su",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": [
-                "Avatar Aang // Aang, Master of Elements"
-              ]
-            },
-            {
-              "player": "Nikolai (Salt Miners)",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 23,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Xmas bracket 3 tourney!!!!",
-          "tid": "xmas-bracket-3-tourney",
-          "date": "2026-12-12T21:00:00Z",
-          "player_count": 23,
-          "event_url": "https://topdeck.gg/event/xmas-bracket-3-tourney",
-          "top_standings": [
-            {
-              "player": "Nicholas Shoot",
-              "wins": 3,
-              "losses": 1,
-              "draws": 0,
-              "commanders": [
-                "Glarb, Calamity's Augur"
-              ]
-            },
-            {
-              "player": "Aaron Blakely",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "John ziomek ",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Regan T",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Jacinda Shoot",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": [
-                "Lathril, Blade of the Elves"
-              ]
-            },
-            {
-              "player": "Dalten Milligan",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Matthew Tompkins",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Ivan M",
-              "wins": 1,
-              "losses": 2,
-              "draws": 1,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 12,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Ajani's List League - Week 2",
-          "tid": "ajanis-list-league-week-1-2026-12-12",
-          "date": "2026-12-12T20:30:00Z",
-          "player_count": 12,
-          "event_url": "https://topdeck.gg/event/ajanis-list-league-week-1-2026-12-12",
-          "top_standings": [
-            {
-              "player": "Vegeta",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Brain The Man",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Grinch",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Car-son",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Jiriya",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "K Man",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Ben",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Mr. Wolf",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 11,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Commander Bracket 3 Tournament 5",
-          "tid": "commander-bracket-3-tournament-5",
-          "date": "2026-12-12T20:30:00Z",
-          "player_count": 11,
-          "event_url": "https://topdeck.gg/event/commander-bracket-3-tournament-5",
-          "top_standings": [
-            {
-              "player": "Jeff J",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Tyler M",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Lorenzo",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Hammy",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Huston",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Tony B",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Vinny C",
-              "wins": 0,
-              "losses": 2,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Michael W",
-              "wins": 0,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 20,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Commander Invitational Qualifier - Discordia Games",
-          "tid": "commander-invitational-qualifier-discordia-games-6",
-          "date": "2026-12-12T20:00:00Z",
-          "player_count": 20,
-          "event_url": "https://topdeck.gg/event/commander-invitational-qualifier-discordia-games-6",
-          "top_standings": [
-            {
-              "player": "James Mabe",
-              "wins": 3,
-              "losses": 0,
-              "draws": 2,
-              "commanders": [
-                "Kraum, Ludevic's Opus",
-                "Tymna the Weaver"
-              ]
-            },
-            {
-              "player": "Raymond wright ",
-              "wins": 3,
-              "losses": 1,
-              "draws": 1,
-              "commanders": [
-                "Thrasios, Triton Hero",
-                "Tymna the Weaver"
-              ]
-            },
-            {
-              "player": "Ian Reeder",
-              "wins": 2,
-              "losses": 2,
-              "draws": 1,
-              "commanders": [
-                "Magda, Brazen Outlaw"
-              ]
-            },
-            {
-              "player": "Carlos Almonte",
-              "wins": 2,
-              "losses": 2,
-              "draws": 1,
-              "commanders": [
-                "Ishai, Ojutai Dragonspeaker",
-                "Rograkh, Son of Rohgahh"
-              ]
-            },
-            {
-              "player": "Kale ",
-              "wins": 2,
-              "losses": 2,
-              "draws": 0,
-              "commanders": [
-                "Kraum, Ludevic's Opus",
-                "Tymna the Weaver"
-              ]
-            },
-            {
-              "player": "Jose Freeze",
-              "wins": 1,
-              "losses": 1,
-              "draws": 2,
-              "commanders": [
-                "Rograkh, Son of Rohgahh",
-                "Silas Renn, Seeker Adept"
-              ]
-            },
-            {
-              "player": "Jacob Long [Insomniac]",
-              "wins": 1,
-              "losses": 1,
-              "draws": 2,
-              "commanders": [
-                "Kenrith, the Returned King"
-              ]
-            },
-            {
-              "player": "AdamDaViking",
-              "wins": 1,
-              "losses": 1,
-              "draws": 2,
-              "commanders": [
-                "Rograkh, Son of Rohgahh",
-                "Thrasios, Triton Hero"
-              ]
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 12,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Commander League Meetup- 12/12",
-          "tid": "commander-league-meetup-1212",
-          "date": "2026-12-12T20:00:00Z",
-          "player_count": 12,
-          "event_url": "https://topdeck.gg/event/commander-league-meetup-1212",
-          "top_standings": [
-            {
-              "player": "Jonathan London",
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Lucas Langley",
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Dustin",
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Estelle Mandeville",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Ben Klinger",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Marcus Roll",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Duncan M",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Thomas MacDougall",
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 8,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Saturday CEDH",
-          "tid": "saturday-cedh-870",
-          "date": "2026-12-12T20:00:00Z",
-          "player_count": 8,
-          "event_url": "https://topdeck.gg/event/saturday-cedh-870",
-          "top_standings": [
-            {
-              "player": "Charles Chen",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Robert Hernandez",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Ryan ",
-              "wins": 1,
-              "losses": 1,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Robert Chester Gervacio",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Tyden Rucker",
-              "wins": 0,
-              "losses": 2,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Grrr \ud83d\udc41\ufe0f\ud83d\ude4f\ud83c\udffc\ud83d\udc99",
-              "wins": 0,
-              "losses": 2,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Tyler Suggs",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Kevin",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 39,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "December 2/3k Cash Event | Dragon Parlor Games 2026 cEDH Season",
-          "tid": "december-2k-event-dragon-parlor-games-2026-cedh-season",
-          "date": "2026-12-12T19:30:00Z",
-          "player_count": 39,
-          "event_url": "https://topdeck.gg/event/december-2k-event-dragon-parlor-games-2026-cedh-season",
-          "top_standings": [
-            {
-              "player": "Jacob Graham [LUX]",
-              "wins": 3,
-              "losses": 2,
-              "draws": 1,
-              "commanders": [
-                "Arcum Dagsson"
-              ]
-            },
-            {
-              "player": "Kayden A Castro [LARP]",
-              "wins": 2,
-              "losses": 1,
-              "draws": 2,
-              "commanders": [
-                "Scion of the Ur-Dragon"
-              ]
-            },
-            {
-              "player": "Jarod polito",
-              "wins": 2,
-              "losses": 1,
-              "draws": 2,
-              "commanders": [
-                "Kenrith, the Returned King"
-              ]
-            },
-            {
-              "player": "Townsyn [LARP]",
-              "wins": 2,
-              "losses": 1,
-              "draws": 2,
-              "commanders": [
-                "Elsha of the Infinite"
-              ]
-            },
-            {
-              "player": "Daniel Janitor Peterson [LARP]",
-              "wins": 2,
-              "losses": 2,
-              "draws": 2,
-              "commanders": [
-                "Kraum, Ludevic's Opus",
-                "Tymna the Weaver"
-              ]
-            },
-            {
-              "player": "Tyler Oates",
-              "wins": 2,
-              "losses": 2,
-              "draws": 2,
-              "commanders": [
-                "Kinnan, Bonder Prodigy"
-              ]
-            },
-            {
-              "player": "Nick Anderson [Lembas]",
-              "wins": 2,
-              "losses": 2,
-              "draws": 1,
-              "commanders": [
-                "Francisco, Fowl Marauder",
-                "Rograkh, Son of Rohgahh"
-              ]
-            },
-            {
-              "player": "Brennen ",
-              "wins": 1,
-              "losses": 1,
-              "draws": 3,
-              "commanders": [
-                "Kethis, the Hidden Hand"
-              ]
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 8,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Golan's CEDH Tournament THREE",
-          "tid": "golans-cedh-tournament-three",
-          "date": "2026-12-12T19:30:00Z",
-          "player_count": 8,
-          "event_url": "https://topdeck.gg/event/golans-cedh-tournament-three",
-          "top_standings": [
-            {
-              "player": "Lichking",
-              "wins": 2,
-              "losses": 1,
-              "draws": 1,
-              "commanders": [
-                "Rograkh, Son of Rohgahh",
-                "Silas Renn, Seeker Adept"
-              ]
-            },
-            {
-              "player": "Justin Rose",
-              "wins": 2,
-              "losses": 1,
-              "draws": 1,
-              "commanders": [
-                "Korvold, Fae-Cursed King"
-              ]
-            },
-            {
-              "player": "Michael Numikoski",
-              "wins": 1,
-              "losses": 2,
-              "draws": 1,
-              "commanders": [
-                "Raph & Mikey, Troublemakers"
-              ]
-            },
-            {
-              "player": "Owen Gray",
-              "wins": 1,
-              "losses": 3,
-              "draws": 0,
-              "commanders": [
-                "Vivi Ornitier"
-              ]
-            },
-            {
-              "player": "Spider Judd",
-              "wins": 0,
-              "losses": 2,
-              "draws": 1,
-              "commanders": [
-                "Urza, Lord Protector"
-              ]
-            },
-            {
-              "player": "Derrick Rader",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": [
-                "Glarb, Calamity's Augur"
-              ]
-            },
-            {
-              "player": "Nathan Rader",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Hunter Wade",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": [
-                "Crystal, Inhuman Princess"
-              ]
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 9,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Jingle Spells: A cEDH Charity Event!",
-          "tid": "jingle-spells-a-cedh-charity-event",
-          "date": "2026-12-12T19:30:00Z",
-          "player_count": 9,
-          "event_url": "https://topdeck.gg/event/jingle-spells-a-cedh-charity-event",
-          "top_standings": [
-            {
-              "player": "Ryan Sullivan",
-              "wins": 4,
-              "losses": 1,
-              "draws": 1,
-              "commanders": [
-                "Glarb, Calamity's Augur"
-              ]
-            },
-            {
-              "player": "Rowan B.K",
-              "wins": 0,
-              "losses": 0,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Dave",
-              "wins": 2,
-              "losses": 3,
-              "draws": 1,
-              "commanders": [
-                "Winota, Joiner of Forces"
-              ]
-            },
-            {
-              "player": "Richard Dargatz",
-              "wins": 2,
-              "losses": 3,
-              "draws": 1,
-              "commanders": [
-                "Hashaton, Scarab's Fist"
-              ]
-            },
-            {
-              "player": "byron d.",
-              "wins": 1,
-              "losses": 4,
-              "draws": 0,
-              "commanders": [
-                "Raph & Mikey, Troublemakers"
-              ]
-            },
-            {
-              "player": "Kaelen",
-              "wins": 1,
-              "losses": 5,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "A.J. Boyd",
-              "wins": 0,
-              "losses": 4,
-              "draws": 1,
-              "commanders": null
-            },
-            {
-              "player": "Christian K",
-              "wins": 0,
-              "losses": 5,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 6,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Saturday Full proxy Edh Event",
-          "tid": "saturday-full-proxy-edh-event-2026-12-19",
-          "date": "2026-12-12T19:15:00Z",
-          "player_count": 6,
-          "event_url": "https://topdeck.gg/event/saturday-full-proxy-edh-event-2026-12-19",
-          "top_standings": [
-            {
-              "player": "Clayton Tice",
-              "wins": 2,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "James Couey",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Devon Burdette",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Sean O'Connor",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Keagan Cope",
-              "wins": 1,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Caleb Sigourney ",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": [
-                "Shalai and Hallar"
-              ]
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 8,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "CEDH HOBBY HORSE SATURDAY 12-12-26",
-          "tid": "cedh-hobby-horse-saturday-12-12-26",
-          "date": "2026-12-12T19:00:00Z",
-          "player_count": 8,
-          "event_url": "https://topdeck.gg/event/cedh-hobby-horse-saturday-12-12-26",
-          "top_standings": [
-            {
-              "player": "Julia Lambert",
-              "wins": 2,
-              "losses": 0,
-              "draws": 2,
-              "commanders": null
-            },
-            {
-              "player": "Wade Petroline",
-              "wins": 1,
-              "losses": 1,
-              "draws": 2,
-              "commanders": null
-            },
-            {
-              "player": "Noah Bliler",
-              "wins": 0,
-              "losses": 0,
-              "draws": 3,
-              "commanders": [
-                "Tayam, Luminous Enigma"
-              ]
-            },
-            {
-              "player": "Ryan Smith",
-              "wins": 0,
-              "losses": 1,
-              "draws": 3,
-              "commanders": [
-                "Nick Fury, Agent of S.H.I.E.L.D."
-              ]
-            },
-            {
-              "player": "Tyler Bell \u3010CHUDS\u3011",
-              "wins": 0,
-              "losses": 1,
-              "draws": 2,
-              "commanders": null
-            },
-            {
-              "player": "mike birch",
-              "wins": 1,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Steven Kampwerth",
-              "wins": 0,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Anthony Williams ",
-              "wins": 0,
-              "losses": 3,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 14,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Magic Stronghold cEDH Medium Rare Stakes Tournament",
-          "tid": "magic-stronghold-cedh-medium-rare-stakes-tournament-289",
-          "date": "2026-12-12T19:00:00Z",
-          "player_count": 14,
-          "event_url": "https://topdeck.gg/event/magic-stronghold-cedh-medium-rare-stakes-tournament-289",
-          "top_standings": [
-            {
-              "player": "Joseph O. (radiojoe)",
-              "wins": 3,
-              "losses": 1,
-              "draws": 2,
-              "commanders": [
-                "Sisay, Weatherlight Captain"
-              ]
-            },
-            {
-              "player": "Caleb",
-              "wins": 2,
-              "losses": 1,
-              "draws": 3,
-              "commanders": [
-                "Ral, Monsoon Mage // Ral, Leyline Prodigy"
-              ]
-            },
-            {
-              "player": "Ryan Lee",
-              "wins": 1,
-              "losses": 1,
-              "draws": 4,
-              "commanders": [
-                "Rograkh, Son of Rohgahh",
-                "Silas Renn, Seeker Adept"
-              ]
-            },
-            {
-              "player": "Alexander Bye",
-              "wins": 2,
-              "losses": 3,
-              "draws": 1,
-              "commanders": [
-                "Kraum, Ludevic's Opus",
-                "Tymna the Weaver"
-              ]
-            },
-            {
-              "player": "Curtis Doucette",
-              "wins": 1,
-              "losses": 2,
-              "draws": 2,
-              "commanders": [
-                "Magda, Brazen Outlaw"
-              ]
-            },
-            {
-              "player": "Kat Houghland",
-              "wins": 1,
-              "losses": 3,
-              "draws": 1,
-              "commanders": [
-                "Vivi Ornitier"
-              ]
-            },
-            {
-              "player": "Cam T",
-              "wins": 1,
-              "losses": 3,
-              "draws": 1,
-              "commanders": [
-                "Rograkh, Son of Rohgahh",
-                "Silas Renn, Seeker Adept"
-              ]
-            },
-            {
-              "player": "Nick Giornofelice",
-              "wins": 1,
-              "losses": 3,
-              "draws": 1,
-              "commanders": [
-                "Sisay, Weatherlight Captain"
-              ]
-            }
-          ],
-          "commanders_extractable": true
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 8,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "high",
-          "name": "Midgar Market x Mageek Proxies",
-          "tid": "midgar-market-x-mageek-proxies",
-          "date": "2026-12-12T19:00:00Z",
-          "player_count": 8,
-          "event_url": "https://topdeck.gg/event/midgar-market-x-mageek-proxies",
-          "top_standings": [
-            {
-              "player": "Ethan Witkowski",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Layfon Henderson",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "James Carrizosa",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Scott Prather ",
-              "wins": 1,
-              "losses": 1,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Dylan Witkowski",
-              "wins": 0,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Asa Tuten [DUB]",
-              "wins": 0,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Melody Massey",
-              "wins": 0,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            },
-            {
-              "player": "Elijah Sukraw",
-              "wins": 0,
-              "losses": 2,
-              "draws": 0,
-              "commanders": null
-            }
-          ],
-          "commanders_extractable": false
-        }
-      ]
+      "rows": []
     },
     "constructed_tiers": {
       "status": "published",
-      "computed_at": "2026-12-14T14:45:02Z",
+      "computed_at": "2026-12-15T14:45:03Z",
       "methodology": "Real tournament-backed win rates for Standard/Pioneer/Modern, computed by us from topdeck.gg's public tournament-results API (Tournament results via topdeck.gg -- see the per-row topdeck_url for the source event). archetype_or_deck = the organizer's own archetype tag when topdeck.gg carries one for that standing, else the raw deck/decklist name reported, else the honest 'Unclassified Deck' bucket -- we never infer an archetype from an unparsed decklist link. sample_size = total recorded match games (wins+losses+draws) across every event counted this run; event_count = distinct tournaments the archetype/deck appeared in; best_finish = its best final standing across those events. Tier = match win rate (S>=60%, A>=55%, B>=50%, C>=45%, else D); an archetype with zero recorded games renders 'unrated', never a guessed tier.",
       "attribution": [
         "Tournament results via topdeck.gg"
@@ -3569,7 +611,7 @@
             "Tournament results via topdeck.gg"
           ],
           "sample_size": 384,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "modern",
           "archetype_or_deck": "Unclassified Deck",
@@ -3587,7 +629,7 @@
             "Tournament results via topdeck.gg"
           ],
           "sample_size": 18,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "low",
           "format": "pioneer",
           "archetype_or_deck": "Unclassified Deck",
@@ -3605,7 +647,7 @@
             "Tournament results via topdeck.gg"
           ],
           "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "format": "standard",
           "archetype_or_deck": "Azorius Control",
@@ -3623,7 +665,7 @@
             "Tournament results via topdeck.gg"
           ],
           "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "format": "standard",
           "archetype_or_deck": "BR Blight Goblins",
@@ -3640,26 +682,8 @@
           "sources": [
             "Tournament results via topdeck.gg"
           ],
-          "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "sample",
-          "format": "standard",
-          "archetype_or_deck": "Golgari Midrange",
-          "tier": "S",
-          "win_rate": 0.75,
-          "wins": 3,
-          "losses": 1,
-          "draws": 0,
-          "event_count": 1,
-          "best_finish": null,
-          "topdeck_url": "https://topdeck.gg/event/torneo-de-magic-arena"
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
           "sample_size": 8,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "format": "standard",
           "archetype_or_deck": "Lifegain",
@@ -3676,17 +700,17 @@
           "sources": [
             "Tournament results via topdeck.gg"
           ],
-          "sample_size": 8,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "sample_size": 4,
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "format": "standard",
           "archetype_or_deck": "Mardu Discard",
           "tier": "B",
           "win_rate": 0.5,
-          "wins": 4,
-          "losses": 3,
+          "wins": 2,
+          "losses": 1,
           "draws": 1,
-          "event_count": 2,
+          "event_count": 1,
           "best_finish": null,
           "topdeck_url": "https://topdeck.gg/event/the-gnarly-griffin-december-standard-tournament-nt"
         },
@@ -3695,7 +719,7 @@
             "Tournament results via topdeck.gg"
           ],
           "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "format": "standard",
           "archetype_or_deck": "Boros Control",
@@ -3713,7 +737,7 @@
             "Tournament results via topdeck.gg"
           ],
           "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "format": "standard",
           "archetype_or_deck": "Boros Dwarves",
@@ -3730,44 +754,26 @@
           "sources": [
             "Tournament results via topdeck.gg"
           ],
-          "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "sample",
-          "format": "standard",
-          "archetype_or_deck": "Abzan Control",
-          "tier": "B",
-          "win_rate": 0.5,
-          "wins": 2,
-          "losses": 2,
-          "draws": 0,
-          "event_count": 1,
-          "best_finish": null,
-          "topdeck_url": "https://topdeck.gg/event/torneo-de-magic-arena"
-        },
-        {
-          "sources": [
-            "Tournament results via topdeck.gg"
-          ],
-          "sample_size": 468,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "sample_size": 270,
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "standard",
           "archetype_or_deck": "Unclassified Deck",
           "tier": "C",
-          "win_rate": 0.4636752136752137,
-          "wins": 217,
-          "losses": 221,
-          "draws": 30,
-          "event_count": 16,
+          "win_rate": 0.4777777777777778,
+          "wins": 129,
+          "losses": 129,
+          "draws": 12,
+          "event_count": 13,
           "best_finish": null,
-          "topdeck_url": "https://topdeck.gg/event/reality-draft"
+          "topdeck_url": "https://topdeck.gg/event/escuela-magic"
         },
         {
           "sources": [
             "Tournament results via topdeck.gg"
           ],
           "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "format": "standard",
           "archetype_or_deck": "Simic Landfall",
@@ -3785,7 +791,7 @@
             "Tournament results via topdeck.gg"
           ],
           "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "format": "standard",
           "archetype_or_deck": "Mono Red Aggro",
@@ -3803,7 +809,7 @@
             "Tournament results via topdeck.gg"
           ],
           "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "format": "standard",
           "archetype_or_deck": "Mono Red Dragons",
@@ -3821,7 +827,7 @@
             "Tournament results via topdeck.gg"
           ],
           "sample_size": 4,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "format": "standard",
           "archetype_or_deck": "Simic Midrange",
@@ -3838,8 +844,8 @@
     },
     "commander_tiers": {
       "status": "published",
-      "computed_at": "2026-12-14T14:45:02Z",
-      "methodology": "Deck-frequency tiers computed by us from the Archidekt public decklist corpus: 'trending' = newest decks (orderBy=-createdAt), 'established' = most-viewed decks (orderBy=-viewCount). Tier is the commander's deck-count rank-percentile within its bucket (S>=90th, A>=70th, B>=40th, C>=15th, else D). This measures popularity + momentum, NOT a constructed win rate \u2014 we don't have proprietary tracker telemetry for that (see METAHUB-SPEC.md's honesty rails). top_inclusions = the non-land cards most often played alongside that commander across the decks we scanned. Tournament-result axis (topdeck.gg): published.",
+      "computed_at": "2026-12-15T14:45:03Z",
+      "methodology": "Deck-frequency tiers computed by us from the Archidekt public decklist corpus: 'trending' = newest decks (orderBy=-createdAt), 'established' = most-viewed decks (orderBy=-viewCount). Tier is the commander's deck-count rank-percentile within its bucket (S>=90th, A>=70th, B>=40th, C>=15th, else D). This measures popularity + momentum, NOT a constructed win rate \u2014 we don't have proprietary tracker telemetry for that (see METAHUB-SPEC.md's honesty rails). top_inclusions = the non-land cards most often played alongside that commander across the decks we scanned. Tournament-result axis (topdeck.gg): pending_key.",
       "attribution": [
         "Decklists via Archidekt (archidekt.com)"
       ],
@@ -3849,7 +855,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Xyris, the Writhing Storm",
           "format": "commander",
@@ -3862,14 +868,14 @@
           ],
           "tier": "S",
           "top_inclusions": [
-            "Decisive Denial",
-            "Cultivate",
-            "Surrakar Spellblade",
-            "Colossal Growth",
-            "Vines of Vastwood",
-            "Tyvar's Stand",
-            "Beamtown Beatstick",
-            "Neheb, Dreadhorde Champion"
+            "Harrow",
+            "Cosmic Hunger",
+            "Tamiyo's Safekeeping",
+            "Trygon Predator",
+            "Joint Exploration",
+            "Eureka Moment",
+            "Bite Down",
+            "Roiling Regrowth"
           ],
           "deck_url": "https://archidekt.com/decks/7031486",
           "art_crop": "https://cards.scryfall.io/art_crop/front/a/f/af0db1d6-5cb1-4917-8e8f-69d5dc184404.jpg?1783921402",
@@ -3880,7 +886,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Baba Lysaga, Night Witch",
           "format": "commander",
@@ -3892,14 +898,14 @@
           ],
           "tier": "A",
           "top_inclusions": [
-            "Galadhrim Ambush",
-            "Mortality Spear",
-            "Tragic Slip",
-            "Will of the Sultai",
-            "Mazirek, Kraul Death Priest",
-            "Utopia Sprawl",
-            "Animate Dead",
-            "Tyvar, Jubilant Brawler"
+            "Braids, Arisen Nightmare",
+            "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+            "Beifong's Bounty Hunters",
+            "Mindless Conscription",
+            "Memnite",
+            "Gift of Compleation",
+            "Baloth Prime",
+            "Reclamation Sage"
           ],
           "deck_url": "https://archidekt.com/decks/1585124",
           "art_crop": "https://cards.scryfall.io/art_crop/front/2/e/2ef42c3f-f22e-4e99-adb0-9e8f8d442347.jpg?1783922697",
@@ -3910,7 +916,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Heliod, Sun-Crowned",
           "format": "commander",
@@ -3921,14 +927,14 @@
           ],
           "tier": "A",
           "top_inclusions": [
-            "Angel's Grace",
-            "Sol Ring",
-            "Recruiter of the Guard",
-            "The One Ring",
+            "Galadriel's Dismissal",
+            "Smothering Tithe",
+            "Leonin Arbiter",
             "Swords to Plowshares",
-            "Silence",
-            "Tezzeret, Cruel Captain",
-            "The Mind Stone"
+            "Orim's Chant",
+            "The One Ring",
+            "Skyclave Apparition",
+            "Walking Ballista"
           ],
           "deck_url": "https://archidekt.com/decks/18520785",
           "art_crop": "https://cards.scryfall.io/art_crop/front/3/2/3245ff74-1f9c-4518-a23f-1579f338f232.jpg?1783915722",
@@ -3939,7 +945,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
           "format": "commander",
@@ -3952,14 +958,14 @@
           ],
           "tier": "B",
           "top_inclusions": [
-            "Spark Double",
-            "Arcane Denial",
-            "Blasphemous Act",
-            "Tergrid, God of Fright // Tergrid's Lantern",
-            "Crux of Fate",
-            "Waste Not",
-            "Opposition Agent",
-            "Deliver Unto Evil"
+            "Cruel Ultimatum",
+            "Geyadrone Dihada",
+            "Talisman of Indulgence",
+            "The Locust God",
+            "Vraska, Betrayal's Sting",
+            "Rhystic Study",
+            "Liliana, Dreadhorde General",
+            "Torment of Hailfire"
           ],
           "deck_url": "https://archidekt.com/decks/17597570",
           "art_crop": "https://cards.scryfall.io/art_crop/front/7/b/7b215968-93a6-4278-ac61-4e3e8c3c3943.jpg?1783934524",
@@ -3970,7 +976,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Mr. House, President and CEO",
           "format": "commander",
@@ -3983,14 +989,14 @@
           ],
           "tier": "B",
           "top_inclusions": [
-            "Sol Ring",
-            "Delina, Wild Mage",
             "Organic Extinction",
+            "Idol of Oblivion",
+            "Delina, Wild Mage",
             "Swords to Plowshares",
-            "Luck Bobblehead",
-            "Reckless Endeavor",
-            "Circuits Act",
-            "Lotho, Corrupt Shirriff"
+            "Spiteful Banditry",
+            "Strength-Testing Hammer",
+            "Steel Overseer",
+            "Wyll, Blade of Frontiers"
           ],
           "deck_url": "https://archidekt.com/decks/7097093",
           "art_crop": "https://cards.scryfall.io/art_crop/front/2/3/23eb3cf7-c90d-4bfa-b125-4fbcb5614468.jpg?1783912421",
@@ -4001,7 +1007,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Thrun, Breaker of Silence",
           "format": "commander",
@@ -4012,14 +1018,14 @@
           ],
           "tier": "B",
           "top_inclusions": [
-            "Elvish Mystic",
-            "Sol Ring",
             "Colossal Majesty",
-            "Enchantress's Presence",
+            "Ancestral Mask",
             "Indomitable Might",
-            "Kenrith's Transformation",
-            "Spider Umbra",
-            "Verduran Enchantress"
+            "Overgrowth",
+            "Lure",
+            "Eidolon of Blossoms",
+            "Ranger's Guile",
+            "Primal Might"
           ],
           "deck_url": "https://archidekt.com/decks/4143061",
           "art_crop": "https://cards.scryfall.io/art_crop/front/1/4/143142a4-0e32-45ca-8036-d0aef5cce122.jpg?1783918195",
@@ -4030,7 +1036,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Cloud, Ex-SOLDIER",
           "format": "commander",
@@ -4043,14 +1049,14 @@
           ],
           "tier": "C",
           "top_inclusions": [
-            "Sol Ring",
-            "Cultivate",
-            "Nature's Lore",
+            "Explorer's Scope",
+            "Rampant Growth",
+            "Lifestream's Blessing",
             "Behemoth Sledge",
-            "Summoning Materia",
-            "Champion's Helm",
-            "Hero's Heirloom",
-            "Tifa, Martial Artist"
+            "Clever Concealment",
+            "Helitrooper",
+            "Puresteel Paladin",
+            "Ultimate Magic: Meteor"
           ],
           "deck_url": "https://archidekt.com/decks/13106990",
           "art_crop": "https://cards.scryfall.io/art_crop/front/1/8/18263a99-378d-45af-8bc1-7188ca2a83a5.jpg?1783906400",
@@ -4061,7 +1067,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Y'shtola, Night's Blessed",
           "format": "commander",
@@ -4074,14 +1080,14 @@
           ],
           "tier": "C",
           "top_inclusions": [
-            "Sol Ring",
-            "Talisman of Progress",
             "Swords to Plowshares",
-            "G'raha Tia, Scion Reborn",
-            "Thought Vessel",
-            "Champions from Beyond",
+            "Relic of Legends",
+            "Emet-Selch of the Third Seat",
+            "Urianger Augurelt",
+            "Lethal Scheme",
+            "Archaeomancer's Map",
             "Crux of Fate",
-            "Torrential Gearhulk"
+            "Rite of Replication"
           ],
           "deck_url": "https://archidekt.com/decks/13107116",
           "art_crop": "https://cards.scryfall.io/art_crop/front/c/7/c7f2c2d5-e052-49e8-b5de-712858c2ea78.jpg?1783906373",
@@ -4092,7 +1098,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Valgavoth, Harrower of Souls",
           "format": "commander",
@@ -4104,14 +1110,14 @@
           ],
           "tier": "D",
           "top_inclusions": [
-            "Syr Konrad, the Grim",
+            "Rampaging Ferocidon",
+            "Grab the Prize",
+            "Braids, Arisen Nightmare",
+            "Light Up the Stage",
+            "Blood Pact",
             "Mind Stone",
-            "Sol Ring",
-            "Massacre Wurm",
-            "Blasphemous Act",
-            "Thought Vessel",
-            "Bedevil",
-            "Mogis, God of Slaughter"
+            "Massacre Girl",
+            "Blasphemous Act"
           ],
           "deck_url": "https://archidekt.com/decks/9189744",
           "art_crop": "https://cards.scryfall.io/art_crop/front/8/d/8d7c1f6c-af45-4449-8cf8-e13830b3df8a.jpg?1783909662",
@@ -4122,64 +1128,52 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
-          "commander": "Heroes in a Half Shell",
+          "commander": "Bonny Pall, Clearcutter",
           "format": "commander",
           "bucket": "trending",
           "deck_count": 1,
           "color_identity": [
-            "Black",
             "Blue",
-            "Green",
-            "Red",
-            "White"
+            "Green"
           ],
           "tier": "S",
-          "top_inclusions": [
-            "Chromatic Lantern",
-            "Sol Ring",
-            "Electric Seaweed",
-            "Cultivate",
-            "Super Combo",
-            "Blasphemous Act",
-            "Continue?",
-            "Arcade Cabinet"
-          ],
-          "deck_url": "https://archidekt.com/decks/29273889",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/2/1/21e8a7ac-bebb-4a1d-a32e-ffb3605dbb56.jpg?1783904192",
-          "image_normal": "https://cards.scryfall.io/normal/front/2/1/21e8a7ac-bebb-4a1d-a32e-ffb3605dbb56.jpg?1783904192"
+          "top_inclusions": [],
+          "deck_url": "https://archidekt.com/decks/29311623",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/4/3/4383ae7c-58ea-4354-93e4-677ad185c3bb.jpg?1783911798",
+          "image_normal": "https://cards.scryfall.io/normal/front/4/3/4383ae7c-58ea-4354-93e4-677ad185c3bb.jpg?1783911798"
         },
         {
           "sources": [
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
-          "commander": "The Beamtown Bullies",
+          "commander": "Terra, Herald of Hope",
           "format": "commander",
           "bucket": "trending",
           "deck_count": 1,
           "color_identity": [
             "Black",
-            "Green",
-            "Red"
+            "Red",
+            "White"
           ],
           "tier": "A",
           "top_inclusions": [],
-          "deck_url": "https://archidekt.com/decks/29273885",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/1/a/1a6d99d0-7088-4b4a-9ce4-5787467e12f1.jpg?1783923502",
-          "image_normal": "https://cards.scryfall.io/normal/front/1/a/1a6d99d0-7088-4b4a-9ce4-5787467e12f1.jpg?1783923502"
+          "deck_url": "https://archidekt.com/decks/29311622",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/5/a/5aa1a2d7-6133-41a9-9662-9008d1309935.jpg?1783906373",
+          "image_normal": "https://cards.scryfall.io/normal/front/5/a/5aa1a2d7-6133-41a9-9662-9008d1309935.jpg?1783906373"
         },
         {
           "sources": [
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
-          "commander": "Jared Carthalion",
+          "commander": "Urtet, Remnant of Memnarch",
           "format": "commander",
           "bucket": "trending",
           "deck_count": 1,
@@ -4191,76 +1185,100 @@
             "White"
           ],
           "tier": "B",
-          "top_inclusions": [],
-          "deck_url": "https://archidekt.com/decks/29273882",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/5/a/5acffa48-9e3f-4ba3-a55f-d459307f46df.jpg?1783921476",
-          "image_normal": "https://cards.scryfall.io/normal/front/5/a/5acffa48-9e3f-4ba3-a55f-d459307f46df.jpg?1783921476"
-        },
-        {
-          "sources": [
-            "Decklists via Archidekt (archidekt.com)"
-          ],
-          "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "sample",
-          "commander": "Bristly Bill, Spine Sower",
-          "format": "commander",
-          "bucket": "trending",
-          "deck_count": 1,
-          "color_identity": [
-            "Green"
-          ],
-          "tier": "B",
           "top_inclusions": [
-            "Sol Ring",
-            "Cultivate",
-            "Heroic Intervention",
-            "Explore",
-            "Wood Elves",
-            "Farseek",
-            "Rampant Growth",
-            "Garruk's Uprising"
+            "Myr Kinsmith",
+            "Gold Myr",
+            "Clock of Omens",
+            "Swords to Plowshares",
+            "Suntouched Myr",
+            "Knighted Myr",
+            "Swiftfoot Boots",
+            "Palladium Myr"
           ],
-          "deck_url": "https://archidekt.com/decks/29273880",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/5/2/52eef0d6-24b7-40b7-8403-e8e863d0cd55.jpg?1783911810",
-          "image_normal": "https://cards.scryfall.io/normal/front/5/2/52eef0d6-24b7-40b7-8403-e8e863d0cd55.jpg?1783911810"
+          "deck_url": "https://archidekt.com/decks/29311619",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/7/a/7aa01ab4-26b0-49dc-8514-b3850d355a21.jpg?1783918152",
+          "image_normal": "https://cards.scryfall.io/normal/front/7/a/7aa01ab4-26b0-49dc-8514-b3850d355a21.jpg?1783918152"
         },
         {
           "sources": [
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
-          "commander": "Lathril, Blade of the Elves",
+          "commander": "Dihada, Binder of Wills",
           "format": "commander",
           "bucket": "trending",
           "deck_count": 1,
           "color_identity": [
             "Black",
+            "Red",
+            "White"
+          ],
+          "tier": "B",
+          "top_inclusions": [],
+          "deck_url": "https://archidekt.com/decks/29311618",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/d/d/ddeb54d6-a600-42b9-98df-20f8d58caed8.jpg?1783921477",
+          "image_normal": "https://cards.scryfall.io/normal/front/d/d/ddeb54d6-a600-42b9-98df-20f8d58caed8.jpg?1783921477"
+        },
+        {
+          "sources": [
+            "Decklists via Archidekt (archidekt.com)"
+          ],
+          "sample_size": 1,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "sample",
+          "commander": "The Unbeatable Squirrel Girl",
+          "format": "commander",
+          "bucket": "trending",
+          "deck_count": 1,
+          "color_identity": [
             "Green"
           ],
           "tier": "C",
           "top_inclusions": [
-            "Elvish Mystic",
-            "Galadhrim Ambush",
-            "Dwynen, Gilt-Leaf Daen",
-            "Overrun",
-            "Skyshroud Poacher",
-            "Crippling Fear",
-            "Gnarlroot Trapper",
-            "Galadhrim Brigade"
+            "Rampant Growth",
+            "Prosperous Innkeeper",
+            "Mirkwood Bats",
+            "Tippy-Toe, Terrific Partner",
+            "Experimental Confectioner",
+            "Heroic Intervention",
+            "Pitiless Plunderer",
+            "Krosan Beast"
           ],
-          "deck_url": "https://archidekt.com/decks/29273865",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/0/7/07efb20a-92be-4924-b07b-09b9e7723625.jpg?1783908559",
-          "image_normal": "https://cards.scryfall.io/normal/front/0/7/07efb20a-92be-4924-b07b-09b9e7723625.jpg?1783908559"
+          "deck_url": "https://archidekt.com/decks/29311615",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/d/8/d8b94ebb-0b3a-4e68-8c0c-3a61ac32f3ef.jpg?1783902911",
+          "image_normal": "https://cards.scryfall.io/normal/front/d/8/d8b94ebb-0b3a-4e68-8c0c-3a61ac32f3ef.jpg?1783902911"
         },
         {
           "sources": [
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "sample",
+          "commander": "Itazura, Lingering Wick",
+          "format": "commander",
+          "bucket": "trending",
+          "deck_count": 1,
+          "color_identity": [
+            "Blue",
+            "Red"
+          ],
+          "tier": "C",
+          "top_inclusions": [
+            "Paradox Haze"
+          ],
+          "deck_url": "https://archidekt.com/decks/29311606",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/4/1/414c5fd9-e1be-4b82-9aec-85c19ca0f480.jpg?1792741657",
+          "image_normal": "https://cards.scryfall.io/normal/front/4/1/414c5fd9-e1be-4b82-9aec-85c19ca0f480.jpg?1792741657"
+        },
+        {
+          "sources": [
+            "Decklists via Archidekt (archidekt.com)"
+          ],
+          "sample_size": 1,
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Baral, Chief of Compliance",
           "format": "competitivebrawl",
@@ -4271,14 +1289,14 @@
           ],
           "tier": "S",
           "top_inclusions": [
-            "Glen Elendra Guardian",
-            "Commandeer",
-            "Curiosity",
-            "Whirlwind Denial",
-            "Overflowing Insight",
-            "Wash Away",
-            "Disallow",
-            "Delver of Secrets // Insectile Aberration"
+            "Floodpits Drowner",
+            "Archmage of Runes",
+            "Invoke the Winds",
+            "Consuming Tide",
+            "Desertion",
+            "Monument to Endurance",
+            "Amphibian Downpour",
+            "Rhystic Study"
           ],
           "deck_url": "https://archidekt.com/decks/24528615",
           "art_crop": "https://cards.scryfall.io/art_crop/front/2/7/2709614c-9b08-4d5b-853a-a4d061d85d70.jpg?1783917308",
@@ -4289,7 +1307,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Sheoldred, the Apocalypse",
           "format": "competitivebrawl",
@@ -4300,14 +1318,14 @@
           ],
           "tier": "S",
           "top_inclusions": [
-            "The Meathook Massacre",
-            "Boggart Trawler // Boggart Bog",
-            "Thoughtseize",
-            "Troll of Khazad-d\u00fbm",
-            "Barrowgoyf",
-            "The Soul Stone",
-            "Insatiable Avarice",
-            "Demonic Tutor"
+            "Ophiomancer",
+            "Expedition Map",
+            "Swiftfoot Boots",
+            "Grim Tutor",
+            "Go for the Throat",
+            "Vampiric Tutor",
+            "Infernal Grasp",
+            "Cling to Dust"
           ],
           "deck_url": "https://archidekt.com/decks/21339688",
           "art_crop": "https://cards.scryfall.io/art_crop/front/d/6/d67be074-cdd4-41d9-ac89-0a0456c4e4b2.jpg?1783921327",
@@ -4318,7 +1336,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Teysa of the Ghost Council",
           "format": "competitivebrawl",
@@ -4330,14 +1348,14 @@
           ],
           "tier": "A",
           "top_inclusions": [
-            "The Meathook Massacre",
+            "Loyal Warhound",
+            "Virtue of Persistence // Locthwain Scorn",
+            "Ravenous Chupacabra",
+            "Ephemerate",
             "Swords to Plowshares",
-            "The Mind Stone",
-            "Thoughtseize",
-            "Lotho, Corrupt Shirriff",
+            "Orcish Bowmasters",
             "Tocasia's Welcome",
-            "Drannith Magistrate",
-            "The Soul Stone"
+            "Skyclave Apparition"
           ],
           "deck_url": "https://archidekt.com/decks/7656890",
           "art_crop": "https://cards.scryfall.io/art_crop/front/a/e/ae7e0a65-c348-4171-a793-9d49da9249d1.jpg?1783911503",
@@ -4348,7 +1366,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Rofellos, Llanowar Emissary",
           "format": "competitivebrawl",
@@ -4359,14 +1377,14 @@
           ],
           "tier": "A",
           "top_inclusions": [
-            "Elvish Mystic",
             "Fierce Empath",
-            "Shapers' Sanctuary",
-            "Ghost Vacuum",
-            "Hexhaven Invigorator",
-            "Ugin, Eye of the Storms",
-            "Icetill Explorer",
-            "The One Ring"
+            "Lotus Cobra",
+            "Craterhoof Behemoth",
+            "Galactus, Devourer of Worlds",
+            "Green Sun's Zenith",
+            "Kamahl's Druidic Vow",
+            "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+            "Utopia Sprawl"
           ],
           "deck_url": "https://archidekt.com/decks/27423412",
           "art_crop": "https://cards.scryfall.io/art_crop/front/6/d/6d63a085-101c-4749-a3a4-1d335c25b10e.jpg?1783939250",
@@ -4377,7 +1395,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Ugin, Eye of the Storms",
           "format": "competitivebrawl",
@@ -4386,14 +1404,14 @@
           "color_identity": [],
           "tier": "B",
           "top_inclusions": [
-            "Ulamog, the Defiler",
+            "Magnifying Glass",
+            "Dowsing Dagger // Lost Vale",
             "Mind Stone",
-            "Wayfarer's Bauble",
             "Krang, Utrom Warlord",
-            "The Ooze",
-            "Horn of Greed",
-            "Voltaic Servant",
-            "Iron Spider, Stark Upgrade"
+            "Meteor Golem",
+            "Marketback Walker",
+            "Zenith Chronicler",
+            "Emrakul, the Exigent Doom"
           ],
           "deck_url": "https://archidekt.com/decks/21852727",
           "art_crop": "https://cards.scryfall.io/art_crop/front/6/4/64a5d494-efa1-446b-bebe-2ad36e154376.jpg?1783907421",
@@ -4404,7 +1422,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Zacama, Primal Calamity",
           "format": "competitivebrawl",
@@ -4417,14 +1435,14 @@
           ],
           "tier": "B",
           "top_inclusions": [
-            "Defense of the Heart",
-            "Entish Restoration",
-            "Regisaur Alpha",
+            "Lotus Cobra",
+            "Rampant Growth",
+            "Scalespeaker Shepherd",
+            "Utopia Sprawl",
             "Swords to Plowshares",
-            "Cultivate",
-            "Carnage Tyrant",
-            "Shared Roots",
-            "Mirari's Wake"
+            "Gwenna, Eyes of Gaea",
+            "Zetalpa, Primal Dawn",
+            "Lightning Bolt"
           ],
           "deck_url": "https://archidekt.com/decks/15891877",
           "art_crop": "https://cards.scryfall.io/art_crop/front/0/5/05c5a9a8-badd-43ab-8408-a13e75407681.jpg?1783913841",
@@ -4435,7 +1453,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Krenko, Mob Boss",
           "format": "competitivebrawl",
@@ -4446,14 +1464,14 @@
           ],
           "tier": "B",
           "top_inclusions": [
-            "Chromatic Lantern",
-            "Burst Lightning",
-            "Improvised Club",
-            "Raid Bombardment",
-            "Goblin Rabblemaster",
-            "Goblin Motivator",
+            "Boggart Brute",
+            "Goblin Instigator",
             "Mox Amber",
-            "Iroh's Demonstration"
+            "Dragonmaster Outcast",
+            "Shivan Fire",
+            "Swiftfoot Boots",
+            "Lightning Strike",
+            "Skirk Prospector"
           ],
           "deck_url": "https://archidekt.com/decks/6476901",
           "art_crop": "https://cards.scryfall.io/art_crop/front/8/2/824b2d73-2151-4e5e-9f05-8f63e2bdcaa9.jpg?1783909065",
@@ -4464,7 +1482,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Eshki Dragonclaw",
           "format": "competitivebrawl",
@@ -4477,14 +1495,14 @@
           ],
           "tier": "C",
           "top_inclusions": [
-            "Elvish Mystic",
-            "Dragonclaw Strike",
-            "Shrieking Drake",
+            "Trinket Mage",
             "Mox Amber",
-            "Noxious Revival",
-            "Spider Manifestation",
-            "Kenrith's Transformation",
-            "Berserk"
+            "Utopia Sprawl",
+            "Fierce Guardianship",
+            "Fleeting Effigy",
+            "Tamiyo's Safekeeping",
+            "Worldweave",
+            "Terrasymbiosis"
           ],
           "deck_url": "https://archidekt.com/decks/17883190",
           "art_crop": "https://cards.scryfall.io/art_crop/front/0/d/0d369c44-78ee-4f3c-bf2b-cddba7fe26d4.jpg?1783907322",
@@ -4495,7 +1513,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Beorn the Fierce",
           "format": "competitivebrawl",
@@ -4506,14 +1524,14 @@
           ],
           "tier": "C",
           "top_inclusions": [
-            "Elvish Mystic",
-            "Sol Ring",
-            "The Earth King",
-            "Entish Restoration",
-            "Cultivate",
-            "Springleaf Parade",
-            "Open the Way",
-            "Forest Bear"
+            "Titania's Command",
+            "Mutable Explorer",
+            "Pale Bears",
+            "Elemental Bond",
+            "Ashcoat Bear",
+            "Lifestream's Blessing",
+            "Grizzly Bears",
+            "Vivien, Champion of the Wilds"
           ],
           "deck_url": "https://archidekt.com/decks/25270545",
           "art_crop": "https://cards.scryfall.io/art_crop/front/3/6/367d5f8b-77ee-47f7-bc71-972d62c280a9.jpg?1784632151",
@@ -4524,7 +1542,7 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "A-Acererak the Archlich",
           "format": "competitivebrawl",
@@ -4535,14 +1553,14 @@
           ],
           "tier": "D",
           "top_inclusions": [
-            "Massacre Wurm",
-            "Semblance Anvil",
-            "Thoughtseize",
-            "The Sibsig Ceremony",
-            "Damnation",
-            "Invoke Despair",
-            "Gilded Lotus",
-            "A-Precipitous Drop"
+            "Ulamog, the Ceaseless Hunger",
+            "Agonizing Remorse",
+            "Bolas's Citadel",
+            "Caged Sun",
+            "Cruelclaw's Heist",
+            "Grim Tutor",
+            "A-Precipitous Drop",
+            "The Immortal Sun"
           ],
           "deck_url": "https://archidekt.com/decks/12547753"
         },
@@ -4551,9 +1569,9 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
-          "commander": "Teval, the Balanced Scale",
+          "commander": "Zimone and Dina",
           "format": "competitivebrawl",
           "bucket": "trending",
           "deck_count": 1,
@@ -4564,113 +1582,283 @@
           ],
           "tier": "S",
           "top_inclusions": [
-            "The One Ring",
-            "Icetill Explorer",
-            "Subtlety",
-            "Thoughtseize",
-            "Deathrite Shaman",
-            "Wash Away",
-            "Verdant Dread",
-            "Utopia Sprawl"
+            "Lotus Cobra",
+            "Rampant Growth",
+            "Mithril Coat",
+            "Zimone, Paradox Sculptor",
+            "Ophiomancer",
+            "Tale of Katara and Toph",
+            "Bloodghast",
+            "Swiftfoot Boots"
           ],
-          "deck_url": "https://archidekt.com/decks/29272276",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/b/5/b5d1955a-9ff0-4f8b-9af8-341371957299.jpg?1783907184",
-          "image_normal": "https://cards.scryfall.io/normal/front/b/5/b5d1955a-9ff0-4f8b-9af8-341371957299.jpg?1783907184"
+          "deck_url": "https://archidekt.com/decks/29305197",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/b/f/bf2af874-1052-4cad-90ed-d80e49d4c68c.jpg?1783916936",
+          "image_normal": "https://cards.scryfall.io/normal/front/b/f/bf2af874-1052-4cad-90ed-d80e49d4c68c.jpg?1783916936"
         },
         {
           "sources": [
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
-          "commander": "K'rrik, Son of Yawgmoth",
+          "commander": "Ajani Resolute",
           "format": "competitivebrawl",
           "bucket": "trending",
           "deck_count": 1,
           "color_identity": [
-            "Black"
+            "White"
           ],
           "tier": "S",
           "top_inclusions": [
-            "The One Ring",
-            "Mind Stone",
-            "Sol Ring",
-            "The Meathook Massacre",
-            "Font of Agonies",
-            "Massacre Wurm",
-            "Diabolic Tutor",
-            "Tendrils of Agony"
+            "Ajani's Pridemate",
+            "Ajani, Strength of the Pride"
           ],
-          "deck_url": "https://archidekt.com/decks/29272046",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/1/3/13be22f7-662e-42ce-825c-89947426ae6a.jpg?1783911443",
-          "image_normal": "https://cards.scryfall.io/normal/front/1/3/13be22f7-662e-42ce-825c-89947426ae6a.jpg?1783911443"
+          "deck_url": "https://archidekt.com/decks/29301005",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/a/5/a5e1a7dd-8c49-4435-935c-bcc78704082b.jpg?1788329189",
+          "image_normal": "https://cards.scryfall.io/normal/front/a/5/a5e1a7dd-8c49-4435-935c-bcc78704082b.jpg?1788329189"
         },
         {
           "sources": [
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
-          "commander": "Tannuk, Steadfast Second",
+          "commander": "Kefka, Court Mage // Kefka, Ruler of Ruin",
           "format": "competitivebrawl",
           "bucket": "trending",
           "deck_count": 1,
           "color_identity": [
+            "Black",
+            "Blue",
             "Red"
           ],
           "tier": "A",
           "top_inclusions": [
-            "The One Ring",
-            "Mind Stone",
-            "Terror of the Peaks",
-            "Skitterbeam Battalion",
-            "Nalfeshnee",
+            "Tainted Pact",
+            "Mox Amber",
             "Blasphemous Act",
-            "Untimely Malfunction",
-            "Defiler of Instinct"
+            "Fierce Guardianship",
+            "The One Ring",
+            "Grim Tutor",
+            "Stifle",
+            "Vampiric Tutor"
           ],
-          "deck_url": "https://archidekt.com/decks/29271548",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/e/5/e5dcb6df-9915-4b30-b94a-5fbf347a205e.jpg?1783905677",
-          "image_normal": "https://cards.scryfall.io/normal/front/e/5/e5dcb6df-9915-4b30-b94a-5fbf347a205e.jpg?1783905677"
+          "deck_url": "https://archidekt.com/decks/29287853",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/8/f/8fcf3fbb-1ddd-437e-81c1-f5a3133f5ee8.jpg?1783906572",
+          "image_normal": "https://cards.scryfall.io/normal/front/8/f/8fcf3fbb-1ddd-437e-81c1-f5a3133f5ee8.jpg?1783906572"
         },
         {
           "sources": [
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
-          "commander": "Alibou, Ancient Witness",
+          "commander": "Ingris Stingerquill",
           "format": "competitivebrawl",
           "bucket": "trending",
           "deck_count": 1,
           "color_identity": [
-            "Red",
-            "White"
+            "Black",
+            "Red"
           ],
           "tier": "A",
           "top_inclusions": [
-            "Scrap Trawler",
+            "Giant Cindermaw",
+            "Mox Amber",
+            "Goblin-town Flunkies",
             "Mind Stone",
-            "The One Ring",
-            "Swords to Plowshares",
-            "Karn, Legacy Reforged",
-            "Oltec Matterweaver",
-            "Blasphemous Act",
-            "Unwinding Clock"
+            "Taurean Mauler",
+            "Swiftfoot Boots",
+            "Shadowspear",
+            "Alesha, Who Laughs at Fate"
           ],
-          "deck_url": "https://archidekt.com/decks/29269222",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/1/0/10ff4bac-1f93-4dd3-987a-523a6f733a1e.jpg?1783906029",
-          "image_normal": "https://cards.scryfall.io/normal/front/1/0/10ff4bac-1f93-4dd3-987a-523a6f733a1e.jpg?1783906029"
+          "deck_url": "https://archidekt.com/decks/29287799",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/6/4/6471b135-33a8-4005-9a07-ebb74e0bf145.jpg?1788878212",
+          "image_normal": "https://cards.scryfall.io/normal/front/6/4/6471b135-33a8-4005-9a07-ebb74e0bf145.jpg?1788878212"
         },
         {
           "sources": [
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "sample",
+          "commander": "Baral, Chief of Compliance",
+          "format": "competitivebrawl",
+          "bucket": "trending",
+          "deck_count": 1,
+          "color_identity": [
+            "Blue"
+          ],
+          "tier": "A",
+          "top_inclusions": [
+            "Galathul Galecaller // Corvid Squall",
+            "Midnight Clock",
+            "Vodalian Hexcatcher",
+            "Valley Floodcaller",
+            "Floodpits Drowner",
+            "The One Ring",
+            "Paradox Kraken",
+            "Thassa's Intervention"
+          ],
+          "deck_url": "https://archidekt.com/decks/29286553",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/2/7/2709614c-9b08-4d5b-853a-a4d061d85d70.jpg?1783917308",
+          "image_normal": "https://cards.scryfall.io/normal/front/2/7/2709614c-9b08-4d5b-853a-a4d061d85d70.jpg?1783917308"
+        },
+        {
+          "sources": [
+            "Decklists via Archidekt (archidekt.com)"
+          ],
+          "sample_size": 1,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "sample",
+          "commander": "Malcolm, Alluring Scoundrel",
+          "format": "competitivebrawl",
+          "bucket": "trending",
+          "deck_count": 1,
+          "color_identity": [
+            "Blue"
+          ],
+          "tier": "A",
+          "top_inclusions": [
+            "Galathul Galecaller // Corvid Squall",
+            "Midnight Clock",
+            "Vodalian Hexcatcher",
+            "Valley Floodcaller",
+            "Floodpits Drowner",
+            "The One Ring",
+            "Paradox Kraken",
+            "Thassa's Intervention"
+          ],
+          "deck_url": "https://archidekt.com/decks/29286553",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/1/9/19d6834d-afa3-4747-a62d-0654f4d9729f.jpg?1783913793",
+          "image_normal": "https://cards.scryfall.io/normal/front/1/9/19d6834d-afa3-4747-a62d-0654f4d9729f.jpg?1783913793"
+        },
+        {
+          "sources": [
+            "Decklists via Archidekt (archidekt.com)"
+          ],
+          "sample_size": 1,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "sample",
+          "commander": "Wan Shi Tong, Librarian",
+          "format": "competitivebrawl",
+          "bucket": "trending",
+          "deck_count": 1,
+          "color_identity": [
+            "Blue"
+          ],
+          "tier": "B",
+          "top_inclusions": [
+            "Galathul Galecaller // Corvid Squall",
+            "Midnight Clock",
+            "Vodalian Hexcatcher",
+            "Valley Floodcaller",
+            "Floodpits Drowner",
+            "The One Ring",
+            "Paradox Kraken",
+            "Thassa's Intervention"
+          ],
+          "deck_url": "https://archidekt.com/decks/29286553",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/e/2/e20da6b5-1057-4a28-9e85-07de714e262f.jpg?1783904979",
+          "image_normal": "https://cards.scryfall.io/normal/front/e/2/e20da6b5-1057-4a28-9e85-07de714e262f.jpg?1783904979"
+        },
+        {
+          "sources": [
+            "Decklists via Archidekt (archidekt.com)"
+          ],
+          "sample_size": 1,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "sample",
+          "commander": "Chandra, Chill of Compliance",
+          "format": "competitivebrawl",
+          "bucket": "trending",
+          "deck_count": 1,
+          "color_identity": [
+            "Blue"
+          ],
+          "tier": "B",
+          "top_inclusions": [
+            "Galathul Galecaller // Corvid Squall",
+            "Midnight Clock",
+            "Vodalian Hexcatcher",
+            "Valley Floodcaller",
+            "Floodpits Drowner",
+            "The One Ring",
+            "Paradox Kraken",
+            "Thassa's Intervention"
+          ],
+          "deck_url": "https://archidekt.com/decks/29286553",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/2/4/240f58ab-944c-4f4c-9df9-5f40b132bf3e.jpg?1788329242",
+          "image_normal": "https://cards.scryfall.io/normal/front/2/4/240f58ab-944c-4f4c-9df9-5f40b132bf3e.jpg?1788329242"
+        },
+        {
+          "sources": [
+            "Decklists via Archidekt (archidekt.com)"
+          ],
+          "sample_size": 1,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "sample",
+          "commander": "Katara, Waterbending Master",
+          "format": "competitivebrawl",
+          "bucket": "trending",
+          "deck_count": 1,
+          "color_identity": [
+            "Blue"
+          ],
+          "tier": "B",
+          "top_inclusions": [
+            "Galathul Galecaller // Corvid Squall",
+            "Midnight Clock",
+            "Vodalian Hexcatcher",
+            "Valley Floodcaller",
+            "Floodpits Drowner",
+            "The One Ring",
+            "Paradox Kraken",
+            "Thassa's Intervention"
+          ],
+          "deck_url": "https://archidekt.com/decks/29286553",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/2/c/2c348122-37e0-443b-861d-ccf2837ce7a3.jpg?1783904828",
+          "image_normal": "https://cards.scryfall.io/normal/front/2/c/2c348122-37e0-443b-861d-ccf2837ce7a3.jpg?1783904828"
+        },
+        {
+          "sources": [
+            "Decklists via Archidekt (archidekt.com)"
+          ],
+          "sample_size": 1,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "sample",
+          "commander": "Kaito, Cunning Infiltrator",
+          "format": "competitivebrawl",
+          "bucket": "trending",
+          "deck_count": 1,
+          "color_identity": [
+            "Blue"
+          ],
+          "tier": "B",
+          "top_inclusions": [
+            "Galathul Galecaller // Corvid Squall",
+            "Midnight Clock",
+            "Vodalian Hexcatcher",
+            "Valley Floodcaller",
+            "Floodpits Drowner",
+            "The One Ring",
+            "Paradox Kraken",
+            "Thassa's Intervention"
+          ],
+          "deck_url": "https://archidekt.com/decks/29286553",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/b/3/b339e1c2-8271-489f-9676-ab0e76629d6a.jpg?1783908558",
+          "image_normal": "https://cards.scryfall.io/normal/front/b/3/b339e1c2-8271-489f-9676-ab0e76629d6a.jpg?1783908558"
+        },
+        {
+          "sources": [
+            "Decklists via Archidekt (archidekt.com)"
+          ],
+          "sample_size": 1,
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
           "commander": "Namor the Sub-Mariner",
           "format": "competitivebrawl",
@@ -4681,16 +1869,16 @@
           ],
           "tier": "B",
           "top_inclusions": [
-            "Consider the Prime Directive",
-            "Dissipate",
-            "Samut, Tyrant of Naktamun",
-            "Merrow Reejerey",
-            "Anticognition",
-            "Louisoix's Sacrifice",
-            "Glorious Gale",
-            "Dispel"
+            "Galathul Galecaller // Corvid Squall",
+            "Midnight Clock",
+            "Vodalian Hexcatcher",
+            "Valley Floodcaller",
+            "Floodpits Drowner",
+            "The One Ring",
+            "Paradox Kraken",
+            "Thassa's Intervention"
           ],
-          "deck_url": "https://archidekt.com/decks/29262243",
+          "deck_url": "https://archidekt.com/decks/29286553",
           "art_crop": "https://cards.scryfall.io/art_crop/front/7/a/7aaefcf9-fbe1-4767-92a5-09825761d116.jpg?1783902956",
           "image_normal": "https://cards.scryfall.io/normal/front/7/a/7aaefcf9-fbe1-4767-92a5-09825761d116.jpg?1783902956"
         },
@@ -4699,164 +1887,191 @@
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
-          "commander": "Giada, Font of Hope",
+          "commander": "Jace, Reality Sculptor",
           "format": "competitivebrawl",
           "bucket": "trending",
           "deck_count": 1,
           "color_identity": [
-            "White"
-          ],
-          "tier": "B",
-          "top_inclusions": [
-            "Gisela, the Broken Blade",
-            "Parhelion II",
-            "Anointer Priest",
-            "Valkyrie's Call",
-            "Fountain of Renewal",
-            "Leyline of Hope",
-            "Patchwork Banner",
-            "Don't Move"
-          ],
-          "deck_url": "https://archidekt.com/decks/29259138",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/c/8/c86cde01-7b67-40a5-9f89-a86dc5e67b4e.jpg?1783908574",
-          "image_normal": "https://cards.scryfall.io/normal/front/c/8/c86cde01-7b67-40a5-9f89-a86dc5e67b4e.jpg?1783908574"
-        },
-        {
-          "sources": [
-            "Decklists via Archidekt (archidekt.com)"
-          ],
-          "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "sample",
-          "commander": "Betor, Kin to All",
-          "format": "competitivebrawl",
-          "bucket": "trending",
-          "deck_count": 1,
-          "color_identity": [
-            "Black",
-            "Green",
-            "White"
-          ],
-          "tier": "B",
-          "top_inclusions": [
-            "Mind Stone",
-            "Colossal Majesty",
-            "Swords to Plowshares",
-            "Hinterland Sanctifier",
-            "Cleanup Crew",
-            "Crystal Fragments // Summon: Alexander",
-            "Ghalta, Stampede Tyrant",
-            "Sylvan Caryatid"
-          ],
-          "deck_url": "https://archidekt.com/decks/29256302",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/b/4/b475b071-5545-483e-a397-89451f258602.jpg?1783907325",
-          "image_normal": "https://cards.scryfall.io/normal/front/b/4/b475b071-5545-483e-a397-89451f258602.jpg?1783907325"
-        },
-        {
-          "sources": [
-            "Decklists via Archidekt (archidekt.com)"
-          ],
-          "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
-          "confidence": "sample",
-          "commander": "King T'Challa // Black Panther, Hope Enduring",
-          "format": "competitivebrawl",
-          "bucket": "trending",
-          "deck_count": 1,
-          "color_identity": [
-            "Blue",
-            "White"
+            "Blue"
           ],
           "tier": "C",
           "top_inclusions": [
+            "Galathul Galecaller // Corvid Squall",
+            "Midnight Clock",
+            "Vodalian Hexcatcher",
+            "Valley Floodcaller",
+            "Floodpits Drowner",
             "The One Ring",
-            "Mystical Tutor",
-            "Silence",
-            "Eidolon of Rhetoric",
-            "Samut, Tyrant of Naktamun",
-            "Mox Amber",
-            "Sink into Stupor // Soporific Springs",
-            "Drannith Magistrate"
+            "Paradox Kraken",
+            "Thassa's Intervention"
           ],
-          "deck_url": "https://archidekt.com/decks/29252613",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/a/d/add7d3ce-aa58-4da0-8c2a-cfd01c3a8975.jpg?1783902911",
-          "image_normal": "https://cards.scryfall.io/normal/front/a/d/add7d3ce-aa58-4da0-8c2a-cfd01c3a8975.jpg?1783902911"
+          "deck_url": "https://archidekt.com/decks/29286553",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/7/4/74087795-0b38-4fd2-9841-147583baca41.jpg?1790075861",
+          "image_normal": "https://cards.scryfall.io/normal/front/7/4/74087795-0b38-4fd2-9841-147583baca41.jpg?1790075861"
         },
         {
           "sources": [
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
-          "commander": "Locutus of Borg",
+          "commander": "Anti-Venom, Horrifying Healer",
+          "format": "competitivebrawl",
+          "bucket": "trending",
+          "deck_count": 1,
+          "color_identity": [
+            "White"
+          ],
+          "tier": "C",
+          "top_inclusions": [
+            "With Great Power . . .",
+            "Swords to Plowshares",
+            "Mangara, the Diplomat",
+            "Swiftfoot Boots",
+            "Shadowspear",
+            "Gideon's Sacrifice",
+            "Emeritus of Truce // Swords to Plowshares",
+            "Gift of Estates"
+          ],
+          "deck_url": "https://archidekt.com/decks/29280058",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/5/6/560384fe-7be0-4b93-a515-2fe687ab2492.jpg?1783905365",
+          "image_normal": "https://cards.scryfall.io/normal/front/5/6/560384fe-7be0-4b93-a515-2fe687ab2492.jpg?1783905365"
+        },
+        {
+          "sources": [
+            "Decklists via Archidekt (archidekt.com)"
+          ],
+          "sample_size": 1,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "sample",
+          "commander": "Tatyova, Benthic Druid",
+          "format": "competitivebrawl",
+          "bucket": "trending",
+          "deck_count": 1,
+          "color_identity": [
+            "Blue",
+            "Green"
+          ],
+          "tier": "C",
+          "top_inclusions": [
+            "Fierce Empath",
+            "Harrow",
+            "Mossborn Hydra",
+            "Archdruid's Charm",
+            "Rofellos, Llanowar Emissary",
+            "Nadu, Winged Wisdom",
+            "The Earth Crystal",
+            "Llanowar Scout"
+          ],
+          "deck_url": "https://archidekt.com/decks/29279778",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/e/a/eabc978a-0666-472d-bdc6-d4b29d29eca4.jpg?1783909051",
+          "image_normal": "https://cards.scryfall.io/normal/front/e/a/eabc978a-0666-472d-bdc6-d4b29d29eca4.jpg?1783909051"
+        },
+        {
+          "sources": [
+            "Decklists via Archidekt (archidekt.com)"
+          ],
+          "sample_size": 1,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "sample",
+          "commander": "Teval, the Balanced Scale",
           "format": "competitivebrawl",
           "bucket": "trending",
           "deck_count": 1,
           "color_identity": [
             "Black",
             "Blue",
-            "White"
+            "Green"
           ],
           "tier": "C",
           "top_inclusions": [
-            "Battle of Wolf 359",
-            "Krang, Utrom Warlord",
-            "Swords to Plowshares",
-            "Primary Unimatrix Adjunct",
-            "Thoughtcast",
-            "Unwinding Clock",
-            "Assault Drone",
-            "Isolinear Processor"
+            "Tainted Pact",
+            "Utopia Sprawl",
+            "Green Sun's Zenith",
+            "Orcish Bowmasters",
+            "Fierce Guardianship",
+            "The One Ring",
+            "Hydroponics Architect",
+            "Verdant Dread"
           ],
-          "deck_url": "https://archidekt.com/decks/29248989",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/8/9/89073e57-6297-45d4-9168-573e49dacbe7.jpg?1793365654",
-          "image_normal": "https://cards.scryfall.io/normal/front/8/9/89073e57-6297-45d4-9168-573e49dacbe7.jpg?1793365654"
+          "deck_url": "https://archidekt.com/decks/29272276",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/b/5/b5d1955a-9ff0-4f8b-9af8-341371957299.jpg?1783907184",
+          "image_normal": "https://cards.scryfall.io/normal/front/b/5/b5d1955a-9ff0-4f8b-9af8-341371957299.jpg?1783907184"
         },
         {
           "sources": [
             "Decklists via Archidekt (archidekt.com)"
           ],
           "sample_size": 1,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "sample",
-          "commander": "Vivi Ornitier",
+          "commander": "Tannuk, Steadfast Second",
           "format": "competitivebrawl",
           "bucket": "trending",
           "deck_count": 1,
           "color_identity": [
-            "Blue",
             "Red"
           ],
           "tier": "D",
           "top_inclusions": [
+            "Overlord of the Boilerbilges",
+            "Balefire Dragon",
+            "Mind Stone",
+            "Blasphemous Act",
+            "Swiftfoot Boots",
             "The One Ring",
-            "Fiery Inscription",
-            "Curiosity",
-            "Solphim, Mayhem Dominus",
-            "Firebrand Archer",
-            "Lightning Bolt",
-            "Tomik, Izzet Sparkmage",
-            "Sink into Stupor // Soporific Springs"
+            "Meteor Golem",
+            "Extinguisher Battleship"
           ],
-          "deck_url": "https://archidekt.com/decks/29248970",
-          "art_crop": "https://cards.scryfall.io/art_crop/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561",
-          "image_normal": "https://cards.scryfall.io/normal/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg?1783906561"
+          "deck_url": "https://archidekt.com/decks/29271548",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/e/5/e5dcb6df-9915-4b30-b94a-5fbf347a205e.jpg?1783905677",
+          "image_normal": "https://cards.scryfall.io/normal/front/e/5/e5dcb6df-9915-4b30-b94a-5fbf347a205e.jpg?1783905677"
+        },
+        {
+          "sources": [
+            "Decklists via Archidekt (archidekt.com)"
+          ],
+          "sample_size": 1,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "sample",
+          "commander": "Alibou, Ancient Witness",
+          "format": "competitivebrawl",
+          "bucket": "trending",
+          "deck_count": 1,
+          "color_identity": [
+            "Red",
+            "White"
+          ],
+          "tier": "D",
+          "top_inclusions": [
+            "Talisman of Conviction",
+            "Smothering Tithe",
+            "Swords to Plowshares",
+            "Mind Stone",
+            "Blasphemous Act",
+            "Swiftfoot Boots",
+            "Palladium Myr",
+            "Myr Battlesphere"
+          ],
+          "deck_url": "https://archidekt.com/decks/29269222",
+          "art_crop": "https://cards.scryfall.io/art_crop/front/1/0/10ff4bac-1f93-4dd3-987a-523a6f733a1e.jpg?1783906029",
+          "image_normal": "https://cards.scryfall.io/normal/front/1/0/10ff4bac-1f93-4dd3-987a-523a6f733a1e.jpg?1783906029"
         }
       ]
     },
     "limited_tiers": {
       "status": "unavailable",
-      "computed_at": "2026-12-14T14:45:02Z",
+      "computed_at": "2026-12-15T14:45:03Z",
       "methodology": "17lands unavailable: published",
       "attribution": [],
       "rows": []
     },
     "formats": {
       "status": "published",
-      "computed_at": "2026-12-14T14:45:02Z",
+      "computed_at": "2026-12-15T14:45:03Z",
       "methodology": "One hub-card row per tracked format: legal-set list + banned/restricted counts from Scryfall legalities (ground truth), our own coverage state for this hub (honest 'pending' where a module isn't live yet), and cite-and-link-only external tracker URLs (untapped.gg, MTGGoldfish) \u2014 we NEVER ingest their numbers, only link to them by name.",
       "attribution": [
         "Card legalities + sets via Scryfall (scryfall.com)"
@@ -4867,7 +2082,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 44,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "standard",
           "format_name": "Standard",
@@ -4930,7 +2145,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 255,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "competitivebrawl",
           "format_name": "Competitive Brawl",
@@ -5204,7 +2419,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 44,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "standardbrawl",
           "format_name": "Brawl",
@@ -5267,7 +2482,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 281,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "commander",
           "format_name": "Commander",
@@ -5554,7 +2769,7 @@
             "ZNC",
             "ZNR"
           ],
-          "banned_count": 83,
+          "banned_count": 81,
           "restricted_count": 0,
           "coverage_state": "published",
           "external_links": {
@@ -5567,7 +2782,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 147,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "pioneer",
           "format_name": "Pioneer",
@@ -5733,7 +2948,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 209,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "modern",
           "format_name": "Modern",
@@ -5961,7 +3176,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 254,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "historic",
           "format_name": "Historic",
@@ -6234,7 +3449,7 @@
             "Card legalities + sets via Scryfall (scryfall.com)"
           ],
           "sample_size": 255,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "format": "timeless",
           "format_name": "Timeless",
@@ -6507,7 +3722,7 @@
     },
     "meta_movers": {
       "status": "published",
-      "computed_at": "2026-12-14T14:45:02Z",
+      "computed_at": "2026-12-15T14:45:03Z",
       "methodology": "Day-over-day diff of THIS hub's own two most recently published mtg-meta.json / mtg-draft.json payloads -- not an external source. Computed at publish time by reading the games-hub clone's EXISTING payload before it is overwritten this run. commander_riser / commander_faller = the top 8 commanders (each direction) by deck_count delta within the SAME format+bucket across the two runs; draft_grade_change = cards whose BuildKit Draft Score grade moved between runs for a set tracked in BOTH payloads' overall_rows; banlist_add / banlist_remove = cards that entered/left a format's banned+restricted list; new_set = a set_code appearing in calendar this run that was not in the previous payload. Every row carries this run's own computed_at (the standard honesty field) PLUS previous_computed_at/current_computed_at -- the two payload timestamps actually being compared. A first publish (no previous payload found in games-hub) or any --dry-run (which never touches the games-hub clone) both ship the honest 'pending_history' status with zero rows rather than guessing a diff.",
       "attribution": [
         "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
@@ -6518,15 +3733,581 @@
             "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
           ],
           "sample_size": 2,
-          "computed_at": "2026-12-14T14:45:02Z",
+          "computed_at": "2026-12-15T14:45:03Z",
           "confidence": "high",
           "kind": "draft_grade_change",
-          "previous_computed_at": "2026-12-13T14:45:02Z",
-          "current_computed_at": "2026-12-14T14:45:02Z",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
           "set_code": "TRK",
-          "card": "Tatyova, Benthic Druid",
+          "card": "Common Goal",
+          "previous_grade": "A",
+          "current_grade": "S"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Tenacious Drone",
+          "previous_grade": "C",
+          "current_grade": "S"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Plasma Cascade",
+          "previous_grade": "B",
+          "current_grade": "A"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Guidance Failure",
+          "previous_grade": "B",
+          "current_grade": "A"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Cantankerous Captain",
+          "previous_grade": "B",
+          "current_grade": "A"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Make It So",
+          "previous_grade": "B",
+          "current_grade": "A"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Planetary Patrol",
+          "previous_grade": "C",
+          "current_grade": "A"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Rogue Artificial Intelligence",
+          "previous_grade": "D",
+          "current_grade": "A"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Moopsy",
+          "previous_grade": "A",
+          "current_grade": "B"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Planetary Bombardment",
+          "previous_grade": "C",
+          "current_grade": "B"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Pattern Buffer Preservation",
+          "previous_grade": "A",
+          "current_grade": "B"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Cybernetic Specialist",
+          "previous_grade": "C",
+          "current_grade": "B"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Saurian Explorer",
           "previous_grade": "D",
           "current_grade": "B"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Marooned",
+          "previous_grade": "D",
+          "current_grade": "B"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Boarding Action",
+          "previous_grade": "B",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Class-F Shuttlecraft",
+          "previous_grade": "A",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Fugitive Listener",
+          "previous_grade": "A",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "First Contact",
+          "previous_grade": "A",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Xindi Surveyors",
+          "previous_grade": "A",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Unexplored Territory",
+          "previous_grade": "D",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Cold-Blooded Crew",
+          "previous_grade": "B",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Savvy Profiteer",
+          "previous_grade": "D",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Dominion Assault Force",
+          "previous_grade": "A",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Perils of the Past",
+          "previous_grade": "B",
+          "current_grade": "D"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Starfleet Spanner Jockey",
+          "previous_grade": "C",
+          "current_grade": "D"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Genesis Effect",
+          "previous_grade": "B",
+          "current_grade": "F"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Earth, Sector 001",
+          "previous_grade": "A",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Ferenginar",
+          "previous_grade": "B",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Qo'noS",
+          "previous_grade": "A",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Romulus",
+          "previous_grade": "B",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Cloak and Phaser",
+          "previous_grade": "S",
+          "current_grade": "C"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Stray from History",
+          "previous_grade": "A",
+          "current_grade": "D"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Tal Shiar Operative",
+          "previous_grade": "B",
+          "current_grade": "D"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Oberth-Class Starship",
+          "previous_grade": "B",
+          "current_grade": "D"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Cha'DIch Investigator",
+          "previous_grade": "S",
+          "current_grade": "D"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Photosynthetic Physician",
+          "previous_grade": "B",
+          "current_grade": "D"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "draft_grade_change",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "set_code": "TRK",
+          "card": "Silicate Surveyor",
+          "previous_grade": "B",
+          "current_grade": "D"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "banlist_remove",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "format": "commander",
+          "card": "Griselbrand"
+        },
+        {
+          "sources": [
+            "BuildKit MTG Meta Hub (diff of our own two most-recently published runs)"
+          ],
+          "sample_size": 2,
+          "computed_at": "2026-12-15T14:45:03Z",
+          "confidence": "high",
+          "kind": "banlist_remove",
+          "previous_computed_at": "2026-12-14T14:45:02Z",
+          "current_computed_at": "2026-12-15T14:45:03Z",
+          "format": "commander",
+          "card": "Sylvan Primordial"
         }
       ]
     }
